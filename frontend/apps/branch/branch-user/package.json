@@ -1,0 +1,13 @@
+{
+  "name": "@frontend-nx2/branch-user",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "branch-user",
+    "tags": [
+      "type:app",
+      "scope:branch-user",
+      "app:remote"
+    ]
+  }
+}

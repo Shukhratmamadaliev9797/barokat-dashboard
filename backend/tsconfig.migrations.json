@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist/migrations",
+    "rootDir": "./migrations",
+    "declaration": false,
+    "sourceMap": false,
+    "incremental": false
+  },
+  "include": ["migrations/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

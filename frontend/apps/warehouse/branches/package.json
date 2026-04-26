@@ -1,0 +1,13 @@
+{
+  "name": "@frontend-nx2/branches",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "branches",
+    "tags": [
+      "type:app",
+      "scope:branches",
+      "app:remote"
+    ]
+  }
+}

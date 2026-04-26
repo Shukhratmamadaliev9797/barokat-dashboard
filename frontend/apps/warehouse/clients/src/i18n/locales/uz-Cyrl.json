@@ -1,0 +1,170 @@
+{
+  "app": {
+    "clients": {
+      "customerRefund": {
+        "modalTitle": "Харидор қўшимча тўлови",
+        "info": {
+          "date": "Сана",
+          "user": "Фойдаланувчи",
+          "warehouse": "Омбор",
+          "usdRate": "Валюта курси (USD)"
+        },
+        "form": {
+          "customerLabel": "Харидор",
+          "customerPlaceholder": "Харидорни танланг...",
+          "paymentType": "Тўлов тури",
+          "amount": "Харидор суммаси",
+          "note": "Изоҳ",
+          "cancel": "Бекор қилиш",
+          "save": "Сақлаш ва ёпиш"
+        },
+        "messages": {
+          "selectCustomer": "Харидор танланг",
+          "amountInvalid": "Харидор суммаси нотўғри",
+          "rateMissing": "USD курси топилмади",
+          "saveError": "Сақлашда хатолик юз берди",
+          "saveSuccess": "Харидор қўшимча тўлови сақланди"
+        },
+        "balance": {
+          "current": {
+            "uzs": "Қарз қолдиғи сўм",
+            "usd": "Қарз қолдиғи доллар",
+            "card": "Қарз қолдиғи карта"
+          },
+          "after": {
+            "uzs": "Қарздан кейин сўм",
+            "usd": "Қарздан кейин доллар",
+            "card": "Қарздан кейин карта"
+          }
+        }
+      },
+      "customerPayment": {
+        "title": "Харидор тўлови",
+        "add": "+ янги тўлов",
+        "placeholder": "Бу саҳифа учун тўловлар рўйхати ва яратиш формаси кейинги босқичда уланади.",
+        "modalTitle": "Харидордан тўлов",
+        "info": {
+          "date": "Сана",
+          "user": "Фойдаланувчи",
+          "warehouse": "Омбор",
+          "usdRate": "Валюта курси (USD)"
+        },
+        "form": {
+          "customerLabel": "Харидор",
+          "customerPlaceholder": "Харидорни танланг...",
+          "paymentType": "Тўлов тури",
+          "amount": "Тўлов суммаси",
+          "note": "Изоҳ",
+          "cancel": "Бекор қилиш",
+          "save": "Сақлаш ва ёпиш"
+        },
+        "messages": {
+          "selectCustomer": "Харидор танланг",
+          "amountInvalid": "Тўлов суммаси нотўғри",
+          "rateMissing": "USD курси топилмади",
+          "notConnected": "Тўловни сақлаш backendга уланмаган",
+          "saveSuccess": "Тўлов муваффақиятли сақланди",
+          "saveError": "Тўловни сақлашда хатолик"
+        },
+        "table": {
+          "loading": "Тўловлар юкланмоқда...",
+          "empty": "Тўловлар топилмади",
+          "clientUnknown": "Харидор номаълум",
+          "columns": {
+            "document": "Ҳужжат",
+            "client": "Харидор",
+            "paymentType": "Тўлов тури",
+            "date": "Сана",
+            "amount": "Сумма",
+            "status": "Ҳолат",
+            "note": "Изоҳ"
+          },
+          "paymentType": {
+            "som": "Сўм",
+            "dollar": "Доллар",
+            "card": "Карта"
+          },
+          "status": {
+            "confirmed": "Тасдиқланган",
+            "cancelled": "Бекор қилинган"
+          }
+        },
+        "balance": {
+          "current": {
+            "uzs": "Қарз қолдиғи сўм",
+            "usd": "Қарз қолдиғи доллар",
+            "card": "Қарз қолдиғи карта"
+          },
+          "after": {
+            "uzs": "Тўловдан кейин сўм",
+            "usd": "Тўловдан кейин доллар",
+            "card": "Тўловдан кейин карта"
+          }
+        }
+      },
+      "balance": {
+        "title": "Қарз маълумотлари",
+        "subtitle": "Харидор ҳисобидаги қарз ҳаракати",
+        "empty": "Қарз маълумотлари топилмади",
+        "remainingDebt": "Қолган қарз",
+        "debtAdded": "Қарз ошган",
+        "debtPaid": "Қарз камайган",
+        "txCount": "Транзакциялар сони",
+        "currency": {
+          "uzs": "Сўм (UZS)",
+          "usd": "Доллар (USD)",
+          "card": "Карта (CARD)"
+        }
+      }
+    },
+    "suppliers": {
+      "title": "Таъминотчилар",
+      "add": "+ Таъминотчи қўшиш",
+      "createTitle": "Янги таъминотчи",
+      "back": "Орқага",
+      "searchPlaceholder": "Номи, телефони ёки манзили бўйича қидиринг...",
+      "empty": "Таъминотчилар топилмади",
+      "open": "Очиш",
+      "viewBalance": "Балансни кўриш",
+      "detailTitle": "Таъминотчи маълумотлари",
+      "update": "Сақлаш",
+      "balanceTitle": "Баланс",
+      "balanceSubtitle": "Ledger ёзувларидан ҳисобланади",
+      "balanceEmpty": "Баланс маълумотлари топилмади",
+      "columns": {
+        "name": "Номи",
+        "phone": "Телефон",
+        "address": "Манзил",
+        "balanceUzs": "UZS баланс",
+        "balanceUsd": "USD баланс",
+        "balanceCard": "CARD баланс",
+        "actions": "Амаллар"
+      },
+      "form": {
+        "name": "Номи",
+        "telephone": "Телефон",
+        "telephone2": "Қўшимча телефон",
+        "address": "Манзил",
+        "term": "Муддат"
+      },
+      "payment": {
+        "title": "Таъминотчига тўлов",
+        "amount": "Сумма *",
+        "currency": "Валюта *",
+        "method": "Тўлов усули *",
+        "exchangeRate": "Доллар курси *",
+        "date": "Сана",
+        "notes": "Изоҳ",
+        "notesPlaceholder": "Қўшимча изоҳ...",
+        "errorAmount": "Суммани киритинг (0 дан катта бўлиши керак)",
+        "errorExchangeRate": "USD учун доллар курсини киритинг",
+        "errorSave": "Тўловни сақлашда хатолик юз берди",
+        "success": "Тўлов муваффақиятли сақланди",
+        "methodCashUZS": "Нақд (Сўм)",
+        "methodCashUSD": "Нақд (Доллар)",
+        "methodCard": "Карта",
+        "methodTransfer": "Ўтказма"
+      }
+    }
+  }
+}

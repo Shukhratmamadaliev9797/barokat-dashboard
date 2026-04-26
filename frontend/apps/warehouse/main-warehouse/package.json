@@ -1,0 +1,13 @@
+{
+  "name": "@frontend-nx2/main-warehouse",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "main-warehouse",
+    "tags": [
+      "type:app",
+      "scope:main-warehouse",
+      "app:remote"
+    ]
+  }
+}

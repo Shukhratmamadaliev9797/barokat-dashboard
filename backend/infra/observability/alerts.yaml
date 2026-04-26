@@ -1,0 +1,57 @@
+﻿apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: smart-city-slo
+  namespace: smart-city
+spec:
+  groups:
+    - name: gateway-slo
+      rules:
+        - alert: GatewayHighErrorRate
+          expr: |
+            sum(rate(http_server_requests_seconds_count{job="gateway",status=~"5.."}[5m]))
+            /
+            sum(rate(http_server_requests_seconds_count{job="gateway"}[5m]))
+            > 0.01
+          for: 10m
+          labels:
+            severity: warning
+          annotations:
+            summary: Gateway error rate > 1%
+            description: Gateway 5xx error rate above 1% for 10m
+        - alert: GatewayHighLatency
+          expr: |
+            histogram_quantile(0.95,
+              sum(rate(http_server_requests_seconds_bucket{job="gateway"}[5m])) by (le)
+            ) > 0.8
+          for: 10m
+          labels:
+            severity: warning
+          annotations:
+            summary: Gateway p95 latency > 800ms
+            description: Gateway p95 latency above 800ms for 10m
+    - name: app-slo
+      rules:
+        - alert: AppHighErrorRate
+          expr: |
+            sum(rate(http_server_requests_seconds_count{job="app",status=~"5.."}[5m]))
+            /
+            sum(rate(http_server_requests_seconds_count{job="app"}[5m]))
+            > 0.01
+          for: 10m
+          labels:
+            severity: warning
+          annotations:
+            summary: App error rate > 1%
+            description: App 5xx error rate above 1% for 10m
+        - alert: AppHighLatency
+          expr: |
+            histogram_quantile(0.95,
+              sum(rate(http_server_requests_seconds_bucket{job="app"}[5m])) by (le)
+            ) > 0.8
+          for: 10m
+          labels:
+            severity: warning
+          annotations:
+            summary: App p95 latency > 800ms
+            description: App p95 latency above 800ms for 10m

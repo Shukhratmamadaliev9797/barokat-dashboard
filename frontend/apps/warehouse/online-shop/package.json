@@ -1,0 +1,13 @@
+{
+  "name": "@frontend-nx2/online-shop",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "online-shop",
+    "tags": [
+      "type:app",
+      "scope:online-shop",
+      "app:remote"
+    ]
+  }
+}

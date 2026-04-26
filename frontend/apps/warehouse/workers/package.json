@@ -1,0 +1,13 @@
+{
+  "name": "@frontend-nx2/workers",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "workers",
+    "tags": [
+      "type:app",
+      "scope:workers",
+      "app:remote"
+    ]
+  }
+}

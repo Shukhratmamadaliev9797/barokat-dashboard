@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "composite": true,
+    "declaration": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
+    "importHelpers": true,
+    "isolatedModules": true,
+    "lib": ["es2022"],
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "noEmitOnError": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "es2022",
+    "customConditions": ["@frontend-nx2/source"],
+    "paths": {
+      "@frontend-nx2/shared": ["libs/shared/src/index.ts"],
+      "@frontend-nx2/store": ["libs/store/src/index.ts"],
+      "@frontend-nx2/ui": ["libs/ui/src/index.ts"],
+      "@frontend-nx2/api": ["libs/api/src/index.ts"],
+      "@frontend-nx2/interfaces": ["libs/interfaces/src/index.d.ts"],
+      "@frontend-nx2/i18n": ["libs/i18n/src/index.ts"]
+    }
+  }
+}

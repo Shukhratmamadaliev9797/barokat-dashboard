@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/schema",
+  "title": "Micro-Frontend App",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "App name (kebab-case recommended)."
+    },
+    "type": {
+      "type": "string",
+      "description": "Create a host or remote app.",
+      "enum": ["host", "remote"],
+      "default": "remote"
+    },
+    "port": {
+      "type": "number",
+      "description": "Dev server port for the app."
+    },
+    "remotes": {
+      "type": "string",
+      "description": "Comma-separated list of remotes (name:port). Only used for host apps."
+    }
+  },
+  "required": ["name"]
+}

@@ -1,0 +1,146 @@
+{
+  "app": {
+    "suppliers": {
+      "title": "Таъминотчилар",
+      "add": "+ Таъминотчи қўшиш",
+      "createTitle": "Янги таъминотчи",
+      "back": "Орқага",
+      "searchPlaceholder": "Номи, телефони ёки манзили бўйича қидиринг...",
+      "empty": "Таъминотчилар топилмади",
+      "open": "Очиш",
+      "viewBalance": "Балансни кўриш",
+      "detailTitle": "Таъминотчи маълумотлари",
+      "update": "Сақлаш",
+      "balanceTitle": "Баланс",
+      "balanceSubtitle": "Ledger ёзувларидан ҳисобланади",
+      "balanceEmpty": "Баланс маълумотлари топилмади",
+      "columns": {
+        "name": "Номи",
+        "phone": "Телефон",
+        "address": "Манзил",
+        "balanceUzs": "UZS баланс",
+        "balanceUsd": "USD баланс",
+        "balanceCard": "CARD баланс",
+        "actions": "Амаллар"
+      },
+      "archiveModal": {
+        "title": "Таъминотчини архивлаш",
+        "confirm": "Архивлаш",
+        "description": "Таъминотчи архивлангач рўйхатдан яширилади. Унга боғланган ҳужжатлар сақланиб қолади."
+      },
+      "form": {
+        "name": "Номи",
+        "telephone": "Телефон",
+        "telephone2": "Қўшимча телефон",
+        "address": "Манзил",
+        "term": "Муддат"
+      },
+      "payment": {
+        "title": "Таъминотчига тўлов",
+        "amount": "Сумма *",
+        "currency": "Валюта *",
+        "method": "Тўлов усули *",
+        "exchangeRate": "Доллар курси *",
+        "date": "Сана",
+        "notes": "Изоҳ",
+        "notesPlaceholder": "Қўшимча изоҳ...",
+        "errorAmount": "Суммани киритинг (0 дан катта бўлиши керак)",
+        "errorExchangeRate": "USD учун доллар курсини киритинг",
+        "errorSave": "Тўловни сақлашда хатолик юз берди",
+        "success": "Тўлов муваффақиятли сақланди",
+        "methodCashUZS": "Нақд (Сўм)",
+        "methodCashUSD": "Нақд (Доллар)",
+        "methodCard": "Карта",
+        "methodTransfer": "Ўтказма"
+      },
+      "paymentPage": {
+        "title": "Таъминотчи тўлови",
+        "add": "Янги тўлов",
+        "modalTitle": "Таъминотчи тўловини қўшиш",
+        "table": {
+          "columns": {
+            "document": "Ҳужжат",
+            "supplier": "Таъминотчи",
+            "method": "Тўлов усули",
+            "date": "Сана",
+            "amount": "Сумма",
+            "note": "Изоҳ"
+          },
+          "loading": "Тўловлар юкланмоқда...",
+          "empty": "Тўловлар топилмади",
+          "unknownSupplier": "Номаълум таъминотчи"
+        },
+        "form": {
+          "supplier": "Таъминотчи",
+          "selectSupplier": "Таъминотчини танланг",
+          "paymentType": "Тўлов тури",
+          "amount": "Сумма",
+          "note": "Изоҳ"
+        },
+        "balance": {
+          "current": {
+            "uzs": "Дўкон қарзи (UZS)",
+            "usd": "Дўкон қарзи (USD)",
+            "card": "Дўкон қарзи (Карта)"
+          },
+          "after": {
+            "uzs": "Таъминотчи қарзи (UZS)",
+            "usd": "Таъминотчи қарзи (USD)",
+            "card": "Таъминотчи қарзи (Карта)"
+          }
+        },
+        "info": {
+          "date": "Сана",
+          "user": "Фойдаланувчи",
+          "warehouse": "Омбор",
+          "usdRate": "USD курси"
+        }
+      },
+      "paymentToSupplierPage": {
+        "title": "Таъминотчига тўлов",
+        "add": "Янги тўлов",
+        "modalTitle": "Таъминотчига тўлов қўшиш",
+        "table": {
+          "columns": {
+            "document": "Ҳужжат",
+            "supplier": "Таъминотчи",
+            "method": "Тўлов усули",
+            "date": "Сана",
+            "amount": "Сумма",
+            "note": "Изоҳ"
+          },
+          "loading": "Тўловлар юкланмоқда...",
+          "empty": "Тўловлар топилмади",
+          "unknownSupplier": "Номаълум таъминотчи"
+        },
+        "form": {
+          "supplier": "Таъминотчи",
+          "selectSupplier": "Таъминотчини танланг",
+          "paymentType": "Тўлов тури",
+          "amount": "Сумма",
+          "note": "Изоҳ"
+        },
+        "balance": {
+          "current": {
+            "uzs": "Жорий қарз UZS",
+            "usd": "Жорий қарз USD",
+            "card": "Жорий қарз CARD"
+          },
+          "after": {
+            "uzs": "Тўловдан кейин UZS",
+            "usd": "Тўловдан кейин USD",
+            "card": "Тўловдан кейин CARD"
+          }
+        },
+        "info": {
+          "date": "Сана",
+          "user": "Фойдаланувчи",
+          "warehouse": "Омбор",
+          "usdRate": "USD курси"
+        }
+      },
+      "search": "Қидирув",
+      "mainInfoTitle": "Асосий маълумотлар"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: parent-api
+  namespace: smart-city
+spec:
+  type: ClusterIP
+  selector:
+    app: parent-api
+  ports:
+    - name: http
+      port: 80
+      targetPort: 5000

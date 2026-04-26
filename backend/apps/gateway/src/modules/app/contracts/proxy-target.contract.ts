@@ -1,0 +1,17 @@
+export type ProxyTarget =
+  | 'app'
+  | 'branch'
+  | 'branchUser'
+  | 'branchInventory'
+  | 'branchInspection'
+  | 'branchMovements'
+  | 'suppliers'
+  | 'clients'
+  | 'workers'
+  | 'mainWarehouse'
+  | 'pos'
+  | 'branchPos'
+  | 'coreSettings'
+  | 'onlineShop'
+  | 'onlineOrders'
+  | 'inspection';

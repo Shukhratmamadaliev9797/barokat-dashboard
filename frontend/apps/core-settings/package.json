@@ -1,0 +1,13 @@
+{
+  "name": "@frontend-nx2/core-settings",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "core-settings",
+    "tags": [
+      "type:app",
+      "scope:core-settings",
+      "app:remote"
+    ]
+  }
+}

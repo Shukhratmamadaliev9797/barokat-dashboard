@@ -1,0 +1,12 @@
+{
+  "name": "pos-e2e",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/warehouse/pos-e2e/src",
+  "tags": [],
+  "implicitDependencies": [
+    "pos"
+  ],
+  "// targets": "to see all targets run: nx show project pos-e2e --web",
+  "targets": {}
+}

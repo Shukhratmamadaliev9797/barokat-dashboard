@@ -1,0 +1,146 @@
+{
+  "app": {
+    "suppliers": {
+      "title": "Поставщики",
+      "add": "+ Добавить поставщика",
+      "createTitle": "Новый поставщик",
+      "back": "Назад",
+      "searchPlaceholder": "Поиск по имени, телефону или адресу...",
+      "empty": "Поставщики не найдены",
+      "open": "Открыть",
+      "viewBalance": "Показать баланс",
+      "detailTitle": "Данные поставщика",
+      "update": "Сохранить",
+      "balanceTitle": "Баланс",
+      "balanceSubtitle": "Сумма по проводкам ledger",
+      "balanceEmpty": "Данные баланса не найдены",
+      "columns": {
+        "name": "Название",
+        "phone": "Телефон",
+        "address": "Адрес",
+        "balanceUzs": "Баланс UZS",
+        "balanceUsd": "Баланс USD",
+        "balanceCard": "Баланс CARD",
+        "actions": "Действия"
+      },
+      "archiveModal": {
+        "title": "Архивировать поставщика",
+        "confirm": "Архивировать",
+        "description": "После архивации поставщик скрывается из списка, но связанные документы сохраняются."
+      },
+      "form": {
+        "name": "Название",
+        "telephone": "Телефон",
+        "telephone2": "Доп. телефон",
+        "address": "Адрес",
+        "term": "Срок"
+      },
+      "payment": {
+        "title": "Оплата поставщику",
+        "amount": "Сумма *",
+        "currency": "Валюта *",
+        "method": "Метод оплаты *",
+        "exchangeRate": "Курс доллара *",
+        "date": "Дата",
+        "notes": "Примечание",
+        "notesPlaceholder": "Дополнительное примечание...",
+        "errorAmount": "Введите сумму (больше 0)",
+        "errorExchangeRate": "Введите курс доллара для USD",
+        "errorSave": "Ошибка сохранения платежа",
+        "success": "Платеж успешно сохранен",
+        "methodCashUZS": "Наличные (UZS)",
+        "methodCashUSD": "Наличные (USD)",
+        "methodCard": "Карта",
+        "methodTransfer": "Перевод"
+      },
+      "paymentPage": {
+        "title": "Оплата поставщику",
+        "add": "Новый платеж",
+        "modalTitle": "Добавить оплату поставщику",
+        "table": {
+          "columns": {
+            "document": "Документ",
+            "supplier": "Поставщик",
+            "method": "Способ оплаты",
+            "date": "Дата",
+            "amount": "Сумма",
+            "note": "Комментарий"
+          },
+          "loading": "Загрузка платежей...",
+          "empty": "Платежи не найдены",
+          "unknownSupplier": "Неизвестный поставщик"
+        },
+        "form": {
+          "supplier": "Поставщик",
+          "selectSupplier": "Выберите поставщика",
+          "paymentType": "Тип оплаты",
+          "amount": "Сумма",
+          "note": "Комментарий"
+        },
+        "balance": {
+          "current": {
+            "uzs": "Текущий долг UZS",
+            "usd": "Текущий долг USD",
+            "card": "Текущий долг CARD"
+          },
+          "after": {
+            "uzs": "После оплаты UZS",
+            "usd": "После оплаты USD",
+            "card": "После оплаты CARD"
+          }
+        },
+        "info": {
+          "date": "Дата",
+          "user": "Пользователь",
+          "warehouse": "Склад",
+          "usdRate": "Курс USD"
+        }
+      },
+      "paymentToSupplierPage": {
+        "title": "Оплата поставщику",
+        "add": "Новый платеж",
+        "modalTitle": "Добавить оплату поставщику",
+        "table": {
+          "columns": {
+            "document": "Документ",
+            "supplier": "Поставщик",
+            "method": "Способ оплаты",
+            "date": "Дата",
+            "amount": "Сумма",
+            "note": "Комментарий"
+          },
+          "loading": "Загрузка платежей...",
+          "empty": "Платежи не найдены",
+          "unknownSupplier": "Неизвестный поставщик"
+        },
+        "form": {
+          "supplier": "Поставщик",
+          "selectSupplier": "Выберите поставщика",
+          "paymentType": "Тип оплаты",
+          "amount": "Сумма",
+          "note": "Комментарий"
+        },
+        "balance": {
+          "current": {
+            "uzs": "Текущий долг UZS",
+            "usd": "Текущий долг USD",
+            "card": "Текущий долг CARD"
+          },
+          "after": {
+            "uzs": "После оплаты UZS",
+            "usd": "После оплаты USD",
+            "card": "После оплаты CARD"
+          }
+        },
+        "info": {
+          "date": "Дата",
+          "user": "Пользователь",
+          "warehouse": "Склад",
+          "usdRate": "Курс USD"
+        }
+      },
+      "search": "Поиск",
+      "mainInfoTitle": "Основная информация"
+    }
+  }
+}

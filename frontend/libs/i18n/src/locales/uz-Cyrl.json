@@ -1,0 +1,195 @@
+{
+  "common": {
+    "appName": "Smart City",
+    "signIn": "Кириш",
+    "signOut": "Чиқиш",
+    "logout": "Чиқиш",
+    "username": "Фойдаланувчи номи",
+    "password": "Парол",
+    "email": "Email",
+    "message": "Хабар",
+    "submit": "Юбориш",
+    "saveChanges": "Ўзгаришларни сақлаш",
+    "cancel": "Бекор қилиш",
+    "save": "Сақлаш",
+    "saving": "Сақланмоқда...",
+    "loading": "Юкланмоқда",
+    "loadingSession": "Сессия текширилмоқда...",
+    "currencyUZS": "Сўм",
+    "currencyUSD": "Доллар",
+    "currencyCard": "Карта",
+    "accessDeniedTitle": "Кириш тақиқланган",
+    "accessDeniedBody": "Ҳисобингизда бу саҳифани кўриш учун рухсат йўқ.",
+    "loginFailed": "Кириш муваффақиятсиз",
+    "authError": "Аутентификация муваффақиятсиз. Қайта уриниб кўринг.",
+    "sessionExpired": "Сессия муддати тугади. Қайта киринг.",
+    "sending": "Юборилмоқда...",
+    "signingIn": "Кирилмоқда...",
+    "signingOut": "Чиқилмоқда...",
+    "success": "Муваффақият",
+    "error": "Хато",
+    "language": "Тил",
+    "languageUzLatn": "Ўзбек (Лотин)",
+    "languageUzCyrl": "Ўзбек (Кирил)",
+    "languageRu": "Рус",
+    "languageEn": "Инглиз",
+    "requiredMarker": "*",
+    "date": {
+      "today": "Бугун"
+    },
+    "table": {
+      "rowsPerPage": "Ҳар саҳифада",
+      "rowsPerPageLabel": "Ҳар саҳифада:",
+      "of": "дан",
+      "search": "Қидириш",
+      "searchPlaceholder": "Қидириш...",
+      "filters": "Фильтрлар",
+      "filterOptions": "Фильтр созламалари",
+      "quickDateFilters": "Тезкор сана фильтрлари",
+      "applyFilters": "Қўллаш",
+      "clearFilters": "Тозалаш",
+      "all": "Барчаси",
+      "selectDate": "Санани танланг",
+      "enterValue": "Қиймат киритинг",
+      "noResults": "Натижа топилмади",
+      "empty": "Маълумот йўқ",
+      "noOptions": "Вариант топилмади",
+      "scrollMore": "Кўпроқ кўриш учун айлантиринг... (қолди {{count}})",
+      "actions": "Амаллар",
+      "loading": "Юкланмоқда...",
+      "daily": "Кунлик",
+      "weekly": "Ҳафталик",
+      "monthly": "Ойлик",
+      "yearly": "Йиллик",
+      "previous": "Олдинги",
+      "next": "Кейинги",
+      "pageRange": "{{start}}-{{end}} дан {{total}}",
+      "ellipsis": "...",
+      "labelSuffix": "{{label}}:",
+      "emptyValue": "-",
+      "createAction": "+ {{label}}"
+    },
+    "menu": {
+      "open": "Менюни очиш",
+      "close": "Менюни ёпиш",
+      "closeSymbol": "×",
+      "expand": "Ён панелни ёйиш",
+      "collapse": "Ён панелни йиғиш"
+    },
+    "panel": {
+      "system": "Тизим",
+      "status": "Ҳолат"
+    },
+    "status": {
+      "ready": "Тайёр"
+    },
+    "themeDark": "Тунги режим",
+    "themeLight": "Кундузги режим"
+  },
+  "inventory": {
+    "title": "Китоблар",
+    "addBook": "+ Китоб қўшиш",
+    "searchPlaceholder": "Code ёки китоб номи бўйича қидириш...",
+    "statusAll": "Барча ҳолатлар",
+    "statusActive": "Фаол",
+    "statusInactive": "Нофаол",
+    "clear": "Тозалаш",
+    "empty": "Ҳозирча китоблар йўқ"
+  },
+  "kirim": {
+    "title": "Товарлар кирими",
+    "subtitle": "Омборга кирган партиялар ва ҳужжатлар",
+    "newKirim": "+ Янги кирим",
+    "searchPlaceholder": "Ҳужжат рақами бўйича қидириш...",
+    "empty": "Ҳозирча киримлар мавжуд эмас",
+    "status": {
+      "all": "Барча ҳолатлар",
+      "draft": "Қоралама",
+      "confirmed": "Тасдиқланган",
+      "cancelled": "Бекор қилинган"
+    },
+    "table": {
+      "date": "Сана",
+      "docNumber": "Ҳужжат рақами",
+      "supplier": "Етказиб берувчи",
+      "itemCount": "Маҳсулотлар сони",
+      "total": "Жами (UZS)",
+      "status": "Ҳолат",
+      "actions": "Амаллар"
+    },
+    "actions": {
+      "view": "Кўриш",
+      "cancel": "Бекор қилиш",
+      "delete": "Ўчириш",
+      "confirmDelete": "Ўчиришни тасдиқлайсизми?",
+      "confirmCancel": "Бекор қилишни тасдиқлайсизми?"
+    },
+    "create": {
+      "title": "Янги кирим",
+      "subtitle": "Кирим ҳужжати маълумотларини киритинг",
+      "saveAsDraft": "Қоралама сифатида сақлаш",
+      "confirmReceipt": "Қабулни тасдиқлаш",
+      "back": "Қайтиш",
+      "header": {
+        "title": "Умумий маълумотлар",
+        "supplier": "Етказиб берувчи",
+        "receivedAt": "Қабул қилиш санаси",
+        "docNumber": "Ҳужжат рақами",
+        "currency": "Валюта",
+        "exchangeRate": "Курс (1 USD = ? UZS)",
+        "totalExtraCost": "Қўшимча харажатлар",
+        "notes": "Изоҳ",
+        "autoDistribute": "Харажатни автоматик тақсимлаш"
+      }
+    },
+    "line": {
+      "type": "Тур",
+      "barcode": "Штрих код",
+      "item": "Маҳсулот",
+      "unit": "Ўлчов",
+      "stock": "Қолдиқ",
+      "batch": "Партия",
+      "qty": "Миқдор",
+      "supplierPrice": "Нарх (Ет.)",
+      "extraPerUnit": "Қўш./дона",
+      "incomingPrice": "Кириш нарxi",
+      "wholesalePercent": "Улгу' %",
+      "wholesalePrice": "Улгу' нарxi",
+      "salePrice": "3-нарх",
+      "retailPrice": "Чакана нарxi",
+      "print": "Чоп",
+      "addItem": "+ Маҳсулот қўшиш"
+    },
+    "modal": {
+      "title": "Маҳсулот қидириш",
+      "searchPlaceholder": "Ном ёки штрих код бўйича...",
+      "filterAll": "Барчаси",
+      "filterBooks": "Китоблар",
+      "filterProducts": "Товарлар",
+      "empty": "Ҳеч нарса топилмади",
+      "stock": "Қолдиқ"
+    },
+    "itemType": {
+      "book": "Китоб",
+      "product": "Товар"
+    },
+    "unit": {
+      "gram": "Грамм",
+      "dona": "Дона",
+      "qadoq": "Қадоқ",
+      "shtuk": "Дона",
+      "upakovka": "Қадоқ",
+      "book": "Дона"
+    },
+    "summary": {
+      "totalQty": "Жами миқдор",
+      "totalSupplier": "Ет. жами",
+      "totalIncoming": "Кириш жами"
+    },
+    "errors": {
+      "draftOnly": "Фақат қоралама ҳужжатни таҳрирлаш мумкин",
+      "confirmFailed": "Тасдиқлашда хато юз берди",
+      "deleteFailed": "Ўчиришда хато юз берди"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+name: Deploy barakot-book to VPS
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch: {}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup SSH agent
+        uses: webfactory/ssh-agent@v0.9.1
+        with:
+          ssh-private-key: ${{ secrets.VPS_SSH_KEY }}
+
+      - name: Deploy barakot-book to VPS
+        run: |
+          set -euo pipefail
+
+          HOST="root@${{ secrets.VPS_HOST }}"
+          SSH_OPTS="-o StrictHostKeyChecking=no -o ServerAliveInterval=30 -o ServerAliveCountMax=6 -o TCPKeepAlive=yes -o ConnectTimeout=20 -o ConnectionAttempts=3"
+          REMOTE_CMD="PUBLIC_HOST=${{ secrets.VPS_HOST }} bash /root/srv/barakot-book/deploy.sh"
+
+          for attempt in 1 2 3; do
+            echo "Deploy attempt ${attempt}/3"
+            if ssh ${SSH_OPTS} "${HOST}" "${REMOTE_CMD}"; then
+              echo "Deploy completed"
+              exit 0
+            fi
+            if [ "${attempt}" -lt 3 ]; then
+              echo "SSH deploy failed, retrying in 15s..."
+              sleep 15
+            fi
+          done
+
+          echo "Deploy failed after 3 attempts"
+          exit 1

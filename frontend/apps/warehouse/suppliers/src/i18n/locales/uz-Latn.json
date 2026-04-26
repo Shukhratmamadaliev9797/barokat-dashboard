@@ -1,0 +1,146 @@
+{
+  "app": {
+    "suppliers": {
+      "title": "Ta'minotchilar",
+      "add": "+ Ta'minotchi qo'shish",
+      "createTitle": "Yangi ta'minotchi",
+      "back": "Orqaga",
+      "searchPlaceholder": "Nomi, telefoni yoki manzili bo'yicha qidiring...",
+      "empty": "Ta'minotchilar topilmadi",
+      "open": "Ochish",
+      "viewBalance": "Balansni ko'rish",
+      "detailTitle": "Ta'minotchi ma'lumotlari",
+      "update": "Saqlash",
+      "balanceTitle": "Balans",
+      "balanceSubtitle": "Ledgerdan hisoblangan holat",
+      "balanceEmpty": "Balans ma'lumotlari topilmadi",
+      "columns": {
+        "name": "Nomi",
+        "phone": "Telefon",
+        "address": "Manzil",
+        "balanceUzs": "UZS balans",
+        "balanceUsd": "USD balans",
+        "balanceCard": "CARD balans",
+        "actions": "Amallar"
+      },
+      "archiveModal": {
+        "title": "Ta'minotchini arxivlash",
+        "confirm": "Arxivlash",
+        "description": "Ta'minotchi arxivlangach ro'yxatdan yashiriladi. Unga bog'langan hujjatlar saqlanib qoladi."
+      },
+      "form": {
+        "name": "Nomi",
+        "telephone": "Telefon",
+        "telephone2": "Qo'shimcha telefon",
+        "address": "Manzil",
+        "term": "Muddat"
+      },
+      "payment": {
+        "title": "Ta'minotchiga to'lov",
+        "amount": "Summa *",
+        "currency": "Valyuta *",
+        "method": "To'lov usuli *",
+        "exchangeRate": "Dollar kursi *",
+        "date": "Sana",
+        "notes": "Izoh",
+        "notesPlaceholder": "Qo'shimcha izoh...",
+        "errorAmount": "Summani kiriting (0 dan katta bo'lishi kerak)",
+        "errorExchangeRate": "USD uchun dollar kursini kiriting",
+        "errorSave": "To'lovni saqlashda xatolik yuz berdi",
+        "success": "To'lov muvaffaqiyatli saqlandi",
+        "methodCashUZS": "Naqd (So'm)",
+        "methodCashUSD": "Naqd (Dollar)",
+        "methodCard": "Karta",
+        "methodTransfer": "O'tkazma"
+      },
+      "paymentPage": {
+        "title": "Ta'minotchi to'lovi",
+        "add": "Yangi to'lov",
+        "modalTitle": "Ta'minotchi to'lovini qo'shish",
+        "table": {
+          "columns": {
+            "document": "Hujjat",
+            "supplier": "Ta'minotchi",
+            "method": "To'lov usuli",
+            "date": "Sana",
+            "amount": "Summa",
+            "note": "Izoh"
+          },
+          "loading": "To'lovlar yuklanmoqda...",
+          "empty": "To'lovlar topilmadi",
+          "unknownSupplier": "Noma'lum ta'minotchi"
+        },
+        "form": {
+          "supplier": "Ta'minotchi",
+          "selectSupplier": "Ta'minotchini tanlang",
+          "paymentType": "To'lov turi",
+          "amount": "Summa",
+          "note": "Izoh"
+        },
+        "balance": {
+          "current": {
+            "uzs": "Do'kon qarzi (UZS)",
+            "usd": "Do'kon qarzi (USD)",
+            "card": "Do'kon qarzi (Karta)"
+          },
+          "after": {
+            "uzs": "Ta'minotchi qarzi (UZS)",
+            "usd": "Ta'minotchi qarzi (USD)",
+            "card": "Ta'minotchi qarzi (Karta)"
+          }
+        },
+        "info": {
+          "date": "Sana",
+          "user": "Foydalanuvchi",
+          "warehouse": "Ombor",
+          "usdRate": "USD kursi"
+        }
+      },
+      "paymentToSupplierPage": {
+        "title": "Ta'minotchiga to'lov",
+        "add": "Yangi to'lov",
+        "modalTitle": "Ta'minotchiga to'lov qo'shish",
+        "table": {
+          "columns": {
+            "document": "Hujjat",
+            "supplier": "Ta'minotchi",
+            "method": "To'lov usuli",
+            "date": "Sana",
+            "amount": "Summa",
+            "note": "Izoh"
+          },
+          "loading": "To'lovlar yuklanmoqda...",
+          "empty": "To'lovlar topilmadi",
+          "unknownSupplier": "Noma'lum ta'minotchi"
+        },
+        "form": {
+          "supplier": "Ta'minotchi",
+          "selectSupplier": "Ta'minotchini tanlang",
+          "paymentType": "To'lov turi",
+          "amount": "Summa",
+          "note": "Izoh"
+        },
+        "balance": {
+          "current": {
+            "uzs": "Joriy qarz UZS",
+            "usd": "Joriy qarz USD",
+            "card": "Joriy qarz CARD"
+          },
+          "after": {
+            "uzs": "To'lovdan keyin UZS",
+            "usd": "To'lovdan keyin USD",
+            "card": "To'lovdan keyin CARD"
+          }
+        },
+        "info": {
+          "date": "Sana",
+          "user": "Foydalanuvchi",
+          "warehouse": "Ombor",
+          "usdRate": "USD kursi"
+        }
+      },
+      "search": "Qidiruv",
+      "mainInfoTitle": "Asosiy ma'lumotlar"
+    }
+  }
+}

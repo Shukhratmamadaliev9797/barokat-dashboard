@@ -1,0 +1,31 @@
+import type { SupplierHardDeleteCheckResponse } from '../../services/suppliers.api';
+
+export type SupplierDetailController = {
+  supplierId: number;
+  apiBase: string;
+  supplierName: string;
+  telephone: string;
+  telephone2: string;
+  address: string;
+  term: string;
+  loading: boolean;
+  loadError: string | null;
+  suppliersPath: string;
+  balance: any;
+  aktSverka: any;
+  isPaymentModalOpen: boolean;
+  paymentDirection: 'DEBIT' | 'CREDIT';
+  setIsPaymentModalOpen: (open: boolean) => void;
+  setPaymentDirection: (direction: 'DEBIT' | 'CREDIT') => void;
+  deleteCheck: SupplierHardDeleteCheckResponse | null;
+  isDeleteCheckLoading: boolean;
+  showDeleteBlockedModal: boolean;
+  isDeleting: boolean;
+  navigate: (path: string | number) => void;
+  currentUser: unknown;
+  requestHardDelete: () => Promise<void>;
+  confirmHardDelete: () => Promise<void>;
+  closeDeleteModals: () => void;
+  onPaymentCreated: () => Promise<void>;
+  retryLoad: () => Promise<void>;
+};

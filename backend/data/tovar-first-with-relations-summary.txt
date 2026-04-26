@@ -1,0 +1,13 @@
+FIRST TOVAR SUMMARY
+Code: 4052
+Description: Муаллими Соний Тажвид қоидалари, ҳарфларнинг махражлари билан (жигарранг) (А4, юмшоқ) 72 бет
+
+LINKED OBJECTS
+- Тури -> Тури, ref=15d2474a-395c-11ec-bfd6-f8633fc0c19a, description=Муаллими Соний Тажвид қоидалари, ҳарфларнинг махражлари билан (жигарранг)
+- Бренд -> Бренд, ref=fde7c85d-2765-11ec-b8ea-dcf50579cf96, description=Аҳмад Ҳодий Мақсудий
+- Модел -> Модел, ref=25f30db3-1aba-11ec-b8e6-dcf50579cf96, description=(А4, юмшоқ)
+- ТипТовара -> ТипТовара, ref=d2f4b82b-11a1-11ea-b1b3-00e04c364508, description=Товар со штрих кодом
+- Нашр -> Нашр, ref=d09501fd-1941-11ec-9bc9-f8633fc0c19a, description=Sano-Standart
+- Бет -> Бет, ref=4fb034fb-cb13-11ee-a9ee-10e7c6e34316, description=72 бет
+- Полка -> Полка, ref=d5a1f605-a73c-11ef-aa93-f8633fc0c19a, description=14 blok 1 qator
+- Склад -> Склад, ref=477b5fe3-11a2-11ea-b1b3-00e04c364508, description=Основной склад

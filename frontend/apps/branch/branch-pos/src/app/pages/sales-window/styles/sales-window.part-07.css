@@ -1,0 +1,55 @@
+.pos-modal-btn.ghost {
+  background: transparent;
+  color: var(--color-title);
+}
+.pos-modal-btn.primary {
+  background: linear-gradient(180deg, #0ea5e9 0%, #0284c7 100%);
+  color: var(--color-white);
+  border-color: #38bdf8;
+}
+.pos-footer {
+  background: linear-gradient(180deg, #18253d 0%, #0f172a 100%);
+  color: var(--color-title);
+  font-size: 12px;
+  border-top: 1px solid var(--color-slate-border);
+}
+.pos-footer-top,
+.pos-footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 12px;
+}
+.pos-footer-bottom {
+  border-top: 1px solid var(--color-slate-border);
+  font-size: 13px;
+}
+@media (max-width: 1200px) {
+  .pos-content {
+    grid-template-columns: 1fr;
+  }
+  .pos-actions-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .pos-info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pos-overview {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 768px) {
+  .pos-total-value {
+    font-size: 34px;
+  }
+  .pos-actions-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .pos-actions-payment-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .pos-overview {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+

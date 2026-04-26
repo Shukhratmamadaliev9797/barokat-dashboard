@@ -1,0 +1,173 @@
+.pos-banner-error {
+  border-color: rgba(239, 68, 68, 0.45);
+  background: rgba(239, 68, 68, 0.12);
+}
+.pos-banner-info {
+  border-color: rgba(56, 189, 248, 0.45);
+  background: rgba(56, 189, 248, 0.12);
+}
+.pos-search-label {
+  display: inline-block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: var(--color-muted);
+}
+.pos-search-input {
+  width: 100%;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--color-slate-border);
+  background: var(--color-panel);
+  color: var(--color-title);
+  padding: 0 12px;
+  font-size: 13px;
+  outline: none;
+}
+.pos-search-input:focus {
+  border-color: var(--color-cyan-500);
+  box-shadow: 0 0 0 1px var(--color-cyan-500);
+}
+.pos-search-trigger {
+  cursor: pointer;
+}
+.pos-search-loading {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--color-muted);
+}
+.pos-recommend-empty {
+  padding: 10px 12px;
+  font-size: 12px;
+  color: var(--color-muted);
+}
+.pos-recommend-list {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  border: 1px solid var(--color-slate-border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--color-panel-strong);
+  z-index: 20;
+}
+.pos-recommend-item {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: var(--color-panel);
+  color: var(--color-title);
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  border-top: 1px solid var(--color-slate-border);
+}
+.pos-recommend-item:first-child {
+  border-top: 0;
+}
+.pos-recommend-item:hover {
+  background: rgba(56, 189, 248, 0.08);
+}
+.pos-recommend-name {
+  color: var(--color-title);
+  font-weight: 600;
+  font-size: 13px;
+}
+.pos-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+.pos-table th {
+  text-align: left;
+  background: var(--color-panel);
+  color: var(--color-title);
+  font-weight: 700;
+  border-right: 1px solid var(--color-slate-border);
+  padding: 10px 10px;
+}
+.pos-table td {
+  border-top: 1px solid var(--color-slate-border);
+  color: var(--color-title);
+  padding: 9px 10px;
+}
+.pos-table tbody tr:nth-child(even) td {
+  background: rgba(255, 255, 255, 0.02);
+}
+.pos-table tbody {
+  overflow-y: auto;
+}
+.pos-empty-row {
+  text-align: center;
+  color: var(--color-muted);
+  padding: 20px 10px !important;
+}
+.pos-overview {
+  border: 1px solid var(--color-slate-border);
+  border-radius: 12px;
+  background: var(--color-panel);
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+  padding: 10px;
+}
+.pos-overview-item {
+  border: 1px solid var(--color-slate-border);
+  border-radius: 10px;
+  background: var(--color-panel-strong);
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.pos-overview-label {
+  font-size: 11px;
+  color: var(--color-muted);
+}
+.pos-overview-value {
+  font-size: 14px;
+  color: var(--color-title);
+}
+.pos-overview-input {
+  width: 100%;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--color-slate-border);
+  background: var(--color-panel);
+  color: var(--color-title);
+  padding: 0 10px;
+  font-size: 14px;
+  outline: none;
+}
+.pos-overview-input:focus {
+  border-color: var(--color-cyan-500);
+  box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.35);
+}
+.pos-overview-item.is-final {
+  border-color: var(--color-cyan-500);
+  box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.35);
+}
+.pos-overview-finish-btn {
+  min-height: 58px;
+  border: 1px solid #38bdf8;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #0ea5e9 0%, #0284c7 100%);
+  color: var(--color-white);
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.pos-overview-finish-btn:hover {
+  border-color: #7dd3fc;
+  background: linear-gradient(180deg, #38bdf8 0%, #0ea5e9 100%);
+}
+.pos-overview-finish-btn.is-return {
+  border-color: #ef4444;
+  background: linear-gradient(180deg, #ef4444 0%, #dc2626 100%);
+}

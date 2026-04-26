@@ -1,0 +1,147 @@
+<ExtractedOneProduct>
+  <PrimaryTovar>
+<v8:CatalogObject.Товар>
+			<v8:IsFolder>false</v8:IsFolder>
+			<v8:Ref xsi:type="v8:CatalogRef.Товар">53361c50-395c-11ec-bfd6-f8633fc0c19a</v8:Ref>
+			<v8:DeletionMark>false</v8:DeletionMark>
+			<v8:Parent xsi:type="v8:CatalogRef.Товар">75b50b83-3af1-11ec-bfd7-f8633fc0c19a</v8:Parent>
+			<v8:Code>4052</v8:Code>
+			<v8:Description>Муаллими Соний Тажвид қоидалари, ҳарфларнинг махражлари билан (жигарранг) (А4, юмшоқ) 72 бет</v8:Description>
+			<v8:Тури xsi:type="v8:CatalogRef.Тури">15d2474a-395c-11ec-bfd6-f8633fc0c19a</v8:Тури>
+			<v8:Бренд xsi:type="v8:CatalogRef.Бренд">fde7c85d-2765-11ec-b8ea-dcf50579cf96</v8:Бренд>
+			<v8:Модел xsi:type="v8:CatalogRef.Модел">25f30db3-1aba-11ec-b8e6-dcf50579cf96</v8:Модел>
+			<v8:ЕдИзм>шт</v8:ЕдИзм>
+			<v8:ШТ>1</v8:ШТ>
+			<v8:Кг>1</v8:Кг>
+			<v8:М2>1</v8:М2>
+			<v8:Тел/>
+			<v8:Комментария/>
+			<v8:АдресКартинки>C:\xampp\htdocs\img\Barakot\Муаллими Соний Тажвид қоидалари, ҳарфларнинг махражлари билан.jpg</v8:АдресКартинки>
+			<v8:ИмяКартинки>Муаллими Соний Тажвид қоидалари, ҳарфларнинг махражлари билан.jpg</v8:ИмяКартинки>
+			<v8:Фото>e1cib/tempstorage/b20a8b1e-c88c-4307-a175-af9091a05364</v8:Фото>
+			<v8:ПродажОптом>0</v8:ПродажОптом>
+			<v8:Продаж>0</v8:Продаж>
+			<v8:МинКолво>10</v8:МинКолво>
+			<v8:Принтер xsi:type="v8:CatalogRef.Принтер">00000000-0000-0000-0000-000000000000</v8:Принтер>
+			<v8:Услуга>0</v8:Услуга>
+			<v8:ТипТовара xsi:type="v8:CatalogRef.ТипТовара">d2f4b82b-11a1-11ea-b1b3-00e04c364508</v8:ТипТовара>
+			<v8:ШтрихКод>9789943520226</v8:ШтрихКод>
+			<v8:ПЛУ>0</v8:ПЛУ>
+			<v8:Весы xsi:type="v8:CatalogRef.ВЕСЫ">00000000-0000-0000-0000-000000000000</v8:Весы>
+			<v8:Клавиатура>0</v8:Клавиатура>
+			<v8:ТипОплата>Наличный</v8:ТипОплата>
+			<v8:ЛоготипФирма>AQEIAAAAAAAAAO+7v3siVSJ9</v8:ЛоготипФирма>
+			<v8:Остатка>0</v8:Остатка>
+			<v8:АдресКартинки1/>
+			<v8:ИмяКартинки1/>
+			<v8:Фото1/>
+			<v8:АдресКартинки2/>
+			<v8:ИмяКартинки2/>
+			<v8:Фото2/>
+			<v8:Изготовления>0001-01-01T00:00:00</v8:Изготовления>
+			<v8:Срок>0001-01-01T00:00:00</v8:Срок>
+			<v8:РасмЕсть>true</v8:РасмЕсть>
+			<v8:Нашр xsi:type="v8:CatalogRef.Нашр">d09501fd-1941-11ec-9bc9-f8633fc0c19a</v8:Нашр>
+			<v8:Инфо>Ахмад Ҳодий Мақсудийнинг "Муаллими соний" китоби асосида қайта нашрга тайёрланган ушбу китобда тажвид коидалари, ҳарфларнинг махражлари батафсил баён этилган.
+Китоб Қуръони каримни, араб алифбосини ўрганишни ният килган ўқувчилар учун дастлабки таълимир.
+Куръон нури қалбингиз, уйингизни нурафшон этсин азиз
+ўқувчилар!</v8:Инфо>
+			<v8:Тил xsi:type="v8:CatalogRef.Тиллар">fde7c85a-2765-11ec-b8ea-dcf50579cf96</v8:Тил>
+			<v8:Янги>true</v8:Янги>
+			<v8:Инфо1/>
+			<v8:Инфо2/>
+			<v8:РасмЕсть1>false</v8:РасмЕсть1>
+			<v8:РасмЕсть2>false</v8:РасмЕсть2>
+			<v8:КопСотилган>false</v8:КопСотилган>
+			<v8:Сони>0</v8:Сони>
+			<v8:Бахо>0</v8:Бахо>
+			<v8:Райтинг>0</v8:Райтинг>
+			<v8:Дата>2023-06-15T00:00:00</v8:Дата>
+			<v8:Беркитиш>false</v8:Беркитиш>
+			<v8:Бет xsi:type="v8:CatalogRef.Бет">4fb034fb-cb13-11ee-a9ee-10e7c6e34316</v8:Бет>
+			<v8:Тип>Китоб</v8:Тип>
+			<v8:Таблич>
+				<v8:ШтрихКод>9789943520226</v8:ШтрихКод>
+				<v8:ДатаПоступ>2021-10-30T00:00:00</v8:ДатаПоступ>
+			</v8:Таблич>
+			<v8:Полка>
+				<v8:Полка xsi:type="v8:CatalogRef.Полка">d5a1f605-a73c-11ef-aa93-f8633fc0c19a</v8:Полка>
+				<v8:Склад xsi:type="v8:CatalogRef.Склад">477b5fe3-11a2-11ea-b1b3-00e04c364508</v8:Склад>
+			</v8:Полка>
+		</v8:CatalogObject.Товар>
+  </PrimaryTovar>
+  <RelatedObjects>
+    <!-- via tag=Тури, ref=15d2474a-395c-11ec-bfd6-f8633fc0c19a -->
+<v8:CatalogObject.Тури>
+			<v8:Ref xsi:type="v8:CatalogRef.Тури">15d2474a-395c-11ec-bfd6-f8633fc0c19a</v8:Ref>
+			<v8:DeletionMark>false</v8:DeletionMark>
+			<v8:Code>4333</v8:Code>
+			<v8:Description>Муаллими Соний Тажвид қоидалари, ҳарфларнинг махражлари билан (жигарранг)</v8:Description>
+		</v8:CatalogObject.Тури>
+    <!-- via tag=Бренд, ref=fde7c85d-2765-11ec-b8ea-dcf50579cf96 -->
+<v8:CatalogObject.Бренд>
+			<v8:Ref xsi:type="v8:CatalogRef.Бренд">fde7c85d-2765-11ec-b8ea-dcf50579cf96</v8:Ref>
+			<v8:DeletionMark>false</v8:DeletionMark>
+			<v8:Code>1252</v8:Code>
+			<v8:Description>Аҳмад Ҳодий Мақсудий</v8:Description>
+			<v8:Фото/>
+			<v8:АдресКартинки/>
+			<v8:ИмяКартинки/>
+			<v8:Инфо/>
+			<v8:РасмЕсть>false</v8:РасмЕсть>
+			<v8:Топ>false</v8:Топ>
+		</v8:CatalogObject.Бренд>
+    <!-- via tag=Модел, ref=25f30db3-1aba-11ec-b8e6-dcf50579cf96 -->
+<v8:CatalogObject.Модел>
+			<v8:Ref xsi:type="v8:CatalogRef.Модел">25f30db3-1aba-11ec-b8e6-dcf50579cf96</v8:Ref>
+			<v8:DeletionMark>false</v8:DeletionMark>
+			<v8:Code>31</v8:Code>
+			<v8:Description>(А4, юмшоқ)</v8:Description>
+		</v8:CatalogObject.Модел>
+    <!-- via tag=ТипТовара, ref=d2f4b82b-11a1-11ea-b1b3-00e04c364508 -->
+<v8:CatalogObject.ТипТовара>
+			<v8:Ref xsi:type="v8:CatalogRef.ТипТовара">d2f4b82b-11a1-11ea-b1b3-00e04c364508</v8:Ref>
+			<v8:DeletionMark>false</v8:DeletionMark>
+			<v8:Code>01</v8:Code>
+			<v8:Description>Товар со штрих кодом</v8:Description>
+			<v8:PredefinedDataName>ТоварСоШтрихКодом</v8:PredefinedDataName>
+		</v8:CatalogObject.ТипТовара>
+    <!-- via tag=Нашр, ref=d09501fd-1941-11ec-9bc9-f8633fc0c19a -->
+<v8:CatalogObject.Нашр>
+			<v8:Ref xsi:type="v8:CatalogRef.Нашр">d09501fd-1941-11ec-9bc9-f8633fc0c19a</v8:Ref>
+			<v8:DeletionMark>false</v8:DeletionMark>
+			<v8:Code>78</v8:Code>
+			<v8:Description>Sano-Standart</v8:Description>
+		</v8:CatalogObject.Нашр>
+    <!-- via tag=Бет, ref=4fb034fb-cb13-11ee-a9ee-10e7c6e34316 -->
+<v8:CatalogObject.Бет>
+			<v8:Ref xsi:type="v8:CatalogRef.Бет">4fb034fb-cb13-11ee-a9ee-10e7c6e34316</v8:Ref>
+			<v8:DeletionMark>false</v8:DeletionMark>
+			<v8:Code>528</v8:Code>
+			<v8:Description>72 бет</v8:Description>
+		</v8:CatalogObject.Бет>
+    <!-- via tag=Полка, ref=d5a1f605-a73c-11ef-aa93-f8633fc0c19a -->
+<v8:CatalogObject.Полка>
+			<v8:Ref xsi:type="v8:CatalogRef.Полка">d5a1f605-a73c-11ef-aa93-f8633fc0c19a</v8:Ref>
+			<v8:DeletionMark>false</v8:DeletionMark>
+			<v8:Code>000000083</v8:Code>
+			<v8:Description>14 blok 1 qator</v8:Description>
+		</v8:CatalogObject.Полка>
+    <!-- via tag=Склад, ref=477b5fe3-11a2-11ea-b1b3-00e04c364508 -->
+<v8:CatalogObject.Склад>
+			<v8:Ref xsi:type="v8:CatalogRef.Склад">477b5fe3-11a2-11ea-b1b3-00e04c364508</v8:Ref>
+			<v8:DeletionMark>false</v8:DeletionMark>
+			<v8:Code>1</v8:Code>
+			<v8:Description>Основной склад</v8:Description>
+			<v8:PredefinedDataName>ОсновнойСклад</v8:PredefinedDataName>
+			<v8:Фирма xsi:type="v8:CatalogRef.Фирма">f8adb57c-ee7f-11e9-98d4-e89a8fa40239</v8:Фирма>
+			<v8:ИНВЕНТАРИЗАЦИЯ>Нет</v8:ИНВЕНТАРИЗАЦИЯ>
+			<v8:Касса/>
+			<v8:Пр>false</v8:Пр>
+			<v8:ИнвентаризацияДата>2023-01-06T18:18:49</v8:ИнвентаризацияДата>
+			<v8:БириктирилганСклад>false</v8:БириктирилганСклад>
+			<v8:АсосийСклад xsi:type="v8:CatalogRef.Склад">477b5fe3-11a2-11ea-b1b3-00e04c364508</v8:АсосийСклад>
+			<v8:Актив>false</v8:Актив>
+		</v8:CatalogObject.Склад>
+  </RelatedObjects>
+</ExtractedOneProduct>

@@ -1,0 +1,13 @@
+{
+  "name": "@frontend-nx2/pos",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "pos",
+    "tags": [
+      "type:app",
+      "scope:pos",
+      "app:remote"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: smart-city-config
+  namespace: smart-city
+data:
+  BASE_URL: "http://smart-city.local"
+  DB_HOST: "postgres.smart-city.svc.cluster.local"
+  DB_PORT: "5432"
+  DB_USER: "smartcity"
+  DB: "smart_city"
+  CORS_ORIGIN: "http://localhost:5173"
+  NODE_ENV: "production"
+  LOG_LEVEL: "info"
+  LOG_PRETTY: "false"

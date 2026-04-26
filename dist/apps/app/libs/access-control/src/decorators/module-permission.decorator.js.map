@@ -1,0 +1,1 @@
+{"version":3,"file":"module-permission.decorator.js","sourceRoot":"","sources":["../../../../../../../backend/libs/access-control/src/decorators/module-permission.decorator.ts"],"names":[],"mappings":";;;AAKA,8CAIC;AATD,2CAA6C;AAGhC,QAAA,sBAAsB,GAAG,oBAAoB,CAAC;AAE3D,SAAgB,iBAAiB,CAC/B,GAAG,YAA2C;IAE9C,OAAO,IAAA,oBAAW,EAAC,8BAAsB,EAAE,YAAY,CAAC,CAAC;AAC3D,CAAC"}

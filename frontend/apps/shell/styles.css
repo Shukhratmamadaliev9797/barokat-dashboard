@@ -1,0 +1,217 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-heading: 'Segoe UI', 'Inter', 'Arial', sans-serif;
+    --font-body: 'Segoe UI', 'Inter', 'Arial', sans-serif;
+    --font-mono:
+      'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    --radius: 8px;
+
+    --color-black: #000000;
+    --color-blue-primary: #00b3f4;
+    --color-green-primary: #00ca95;
+    --color-navy-dark: #070c34;
+    --color-navy-deep: #09184f;
+    --color-graphite: #252938;
+    --color-cyan: #32c5e9;
+    --color-slate-border: #343f4b;
+    --color-violet-deep: #443dc5;
+    --color-cyan-bright: #46bee9;
+    --color-cyan-accent: #47dae8;
+    --color-sky-glow: #4db6e5;
+    --color-mint: #50e3c2;
+    --color-blue-soft: #568aea;
+    --color-teal: #58b3cc;
+    --color-blue-strong: #5a8bfa;
+    --color-indigo: #6176f4;
+    --color-sky: #67a1e5;
+    --color-aqua: #67e0e3;
+    --color-blue: #73a0fa;
+    --color-green: #73deb3;
+    --color-purple: #831bdb;
+    --color-cyan-icon: #89e5ff;
+    --color-lavender: #909dff;
+    --color-blue-gray: #94b5ca;
+    --color-gray: #999;
+    --color-green-soft: #9ae8ac;
+    --color-title: #b2cfee;
+    --color-title-alt: #bcdcf0;
+    --color-title-bright: #bcdcff;
+    --color-text-muted: #c0c9d2;
+    --color-text-light: #d1e6eb;
+    --color-red: #f00;
+    --color-orange: #f58158;
+    --color-peach: #ffd1a3;
+    --color-white: #fff;
+
+    --color-black-soft: rgba(0, 0, 0, 0.3);
+    --color-black-medium: rgba(0, 0, 0, 0.5);
+    --color-cyan-zero: rgba(0, 255, 233, 0);
+    --color-blue-glow-strong: rgba(0, 179, 244, 0.9);
+    --color-blue-glow-zero: rgba(0, 179, 244, 0);
+    --color-blue-glow-soft: rgba(0, 179, 244, 0.3);
+    --color-green-glow-strong: rgba(0, 202, 149, 0.9);
+    --color-green-glow-zero: rgba(0, 202, 149, 0);
+    --color-green-glow-soft: rgba(0, 202, 149, 0.3);
+    --color-indigo-soft: rgba(102, 105, 240, 0.3);
+    --color-purple-glow-strong: rgba(107, 91, 237, 0.7);
+    --color-deep-ink: rgba(11, 12, 31, 1);
+    --color-violet-soft: rgba(114, 113, 233, 0.4);
+    --color-blue-glow-solid: rgba(115, 149, 255, 1);
+    --color-blue-glow-light: rgba(135, 138, 255, 0.5);
+    --color-violet-haze: rgba(160, 159, 246, 0.6);
+    --color-purple-haze: rgba(175, 143, 230, 0.5);
+    --color-panel: rgba(19, 25, 47, 0.6);
+    --color-panel-strong: rgba(19, 25, 47, 0.8);
+    --color-white-solid: rgba(255, 255, 255, 1);
+    --color-peach-soft: rgba(255, 209, 163, 0.5);
+    --color-white-faint: rgba(255, 255, 255, 0.1);
+    --color-teal-glow: rgba(34, 224, 214, 0.8);
+    --color-blue-ink: rgba(5, 137, 186, 1);
+    --color-indigo-mist: rgba(73, 86, 166, 0.1);
+    --color-violet-mist: rgba(79, 76, 192, 0.3);
+    --color-blue-fade-05: rgba(84, 136, 255, 0.05);
+    --color-blue-fade-10: rgba(84, 136, 255, 0.1);
+    --color-blue-fade-20: rgba(84, 136, 255, 0.2);
+    --color-blue-fade-30: rgba(84, 136, 255, 0.3);
+    --color-blue-fade-40: rgba(84, 136, 255, 0.4);
+    --color-blue-fade-50: rgba(84, 136, 255, 0.5);
+
+    --gradient-text-value: linear-gradient(to bottom, #fff, #4db6e5);
+    --gradient-text-feedback: linear-gradient(to bottom, #fff, #6176f4);
+  }
+
+  html {
+    font-family: var(--font-body);
+  }
+
+  body {
+    background-color: var(--color-navy-deep);
+    color: var(--color-text-light);
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+@layer base {
+  :root {
+    --login-bg: #f4f7fc;
+    --login-card-bg: rgba(255, 255, 255, 0.94);
+    --login-border: rgba(148, 163, 184, 0.35);
+    --login-blob-1: rgba(14, 165, 233, 0.18);
+    --login-blob-2: rgba(45, 212, 191, 0.16);
+    --login-blob-3: rgba(56, 189, 248, 0.2);
+  }
+
+  .dark {
+    --login-bg: #09090b;
+    --login-card-bg: rgba(24, 24, 27, 0.92);
+    --login-border: rgba(63, 63, 70, 0.55);
+    --login-blob-1: rgba(39, 39, 42, 0.32);
+    --login-blob-2: rgba(63, 63, 70, 0.24);
+    --login-blob-3: rgba(82, 82, 91, 0.2);
+  }
+}
+
+@layer base {
+  :root {
+    --color-navy-dark: #f8fafc;
+    --color-navy-deep: #ffffff;
+    --color-panel: rgba(255, 255, 255, 0.92);
+    --color-panel-strong: rgba(255, 255, 255, 0.98);
+    --color-white-faint: rgba(15, 23, 42, 0.1);
+    --color-title: #0f172a;
+    --color-title-bright: #020617;
+    --color-text-muted: #64748b;
+    --color-text-light: #334155;
+    --color-cyan-icon: #334155;
+    --color-orange: #ff4d4f;
+    --color-peach-soft: rgba(255, 77, 79, 0.14);
+    --color-indigo-mist: rgba(15, 23, 42, 0.05);
+    --color-blue-fade-10: rgba(15, 23, 42, 0.05);
+    --color-blue-fade-20: rgba(15, 23, 42, 0.1);
+    --color-slate-border: #dbe2ea;
+
+    --online-status-paid-border-active: #15803d;
+    --online-status-paid-bg-active: #dcfce7;
+    --online-status-paid-text-active: #14532d;
+    --online-status-paid-border-idle: #4ade80;
+    --online-status-paid-text-idle: #166534;
+
+    --online-status-delivered-border-active: #0369a1;
+    --online-status-delivered-bg-active: #e0f2fe;
+    --online-status-delivered-text-active: #0c4a6e;
+    --online-status-delivered-border-idle: #38bdf8;
+    --online-status-delivered-text-idle: #075985;
+
+    --online-status-failed-border-active: #b45309;
+    --online-status-failed-bg-active: #ffedd5;
+    --online-status-failed-text-active: #7c2d12;
+    --online-status-failed-border-idle: #fb923c;
+    --online-status-failed-text-idle: #9a3412;
+
+    --online-status-cancelled-border-active: #b91c1c;
+    --online-status-cancelled-bg-active: #fee2e2;
+    --online-status-cancelled-text-active: #7f1d1d;
+    --online-status-cancelled-border-idle: #f87171;
+    --online-status-cancelled-text-idle: #991b1b;
+  }
+
+  .dark {
+    --color-navy-dark: #0a0a0b;
+    --color-navy-deep: #09090b;
+    --color-panel: rgba(24, 24, 27, 0.72);
+    --color-panel-strong: rgba(24, 24, 27, 0.94);
+    --color-white-faint: rgba(244, 244, 245, 0.1);
+    --color-title: #f4f4f5;
+    --color-title-bright: #fafafa;
+    --color-text-muted: #a1a1aa;
+    --color-text-light: #e4e4e7;
+    --color-cyan-icon: #d4d4d8;
+    --color-orange: #ff4d4f;
+    --color-peach-soft: rgba(255, 77, 79, 0.2);
+    --color-indigo-mist: rgba(244, 244, 245, 0.06);
+    --color-blue-fade-10: rgba(244, 244, 245, 0.06);
+    --color-blue-fade-20: rgba(244, 244, 245, 0.12);
+    --color-slate-border: #27272a;
+
+    --online-status-paid-border-active: #22c55e;
+    --online-status-paid-bg-active: rgba(34, 197, 94, 0.2);
+    --online-status-paid-text-active: #bbf7d0;
+    --online-status-paid-border-idle: rgba(34, 197, 94, 0.45);
+    --online-status-paid-text-idle: #86efac;
+
+    --online-status-delivered-border-active: #38bdf8;
+    --online-status-delivered-bg-active: rgba(56, 189, 248, 0.2);
+    --online-status-delivered-text-active: #bae6fd;
+    --online-status-delivered-border-idle: rgba(56, 189, 248, 0.45);
+    --online-status-delivered-text-idle: #7dd3fc;
+
+    --online-status-failed-border-active: #fb923c;
+    --online-status-failed-bg-active: rgba(251, 146, 60, 0.22);
+    --online-status-failed-text-active: #fed7aa;
+    --online-status-failed-border-idle: rgba(251, 146, 60, 0.45);
+    --online-status-failed-text-idle: #fdba74;
+
+    --online-status-cancelled-border-active: #f87171;
+    --online-status-cancelled-bg-active: rgba(248, 113, 113, 0.2);
+    --online-status-cancelled-text-active: #fecaca;
+    --online-status-cancelled-border-idle: rgba(248, 113, 113, 0.45);
+    --online-status-cancelled-text-idle: #fca5a5;
+  }
+}

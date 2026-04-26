@@ -1,0 +1,12 @@
+{
+  "name": "workers-e2e",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/warehouse/workers-e2e/src",
+  "tags": [],
+  "implicitDependencies": [
+    "workers"
+  ],
+  "// targets": "to see all targets run: nx show project workers-e2e --web",
+  "targets": {}
+}

@@ -1,0 +1,195 @@
+{
+  "common": {
+    "appName": "Smart City",
+    "signIn": "Kirish",
+    "signOut": "Chiqish",
+    "logout": "Chiqish",
+    "username": "Foydalanuvchi nomi",
+    "password": "Parol",
+    "email": "Email",
+    "message": "Xabar",
+    "submit": "Yuborish",
+    "saveChanges": "O'zgarishlarni saqlash",
+    "cancel": "Bekor qilish",
+    "save": "Saqlash",
+    "saving": "Saqlanmoqda...",
+    "loading": "Yuklanmoqda",
+    "loadingSession": "Sessiya tekshirilmoqda...",
+    "currencyUZS": "So'm",
+    "currencyUSD": "Dollar",
+    "currencyCard": "Karta",
+    "accessDeniedTitle": "Kirish taqiqlangan",
+    "accessDeniedBody": "Hisobingizda bu sahifani ko'rish uchun ruxsat yo'q.",
+    "loginFailed": "Kirish muvaffaqiyatsiz",
+    "authError": "Autentifikatsiya muvaffaqiyatsiz. Qayta urinib ko'ring.",
+    "sessionExpired": "Sessiya muddati tugadi. Qayta kiring.",
+    "sending": "Yuborilmoqda...",
+    "signingIn": "Kirilmoqda...",
+    "signingOut": "Chiqilmoqda...",
+    "success": "Muvaffaqiyat",
+    "error": "Xato",
+    "language": "Til",
+    "languageUzLatn": "O'zbek (Lotin)",
+    "languageUzCyrl": "O'zbek (Kiril)",
+    "languageRu": "Rus",
+    "languageEn": "Ingliz",
+    "requiredMarker": "*",
+    "date": {
+      "today": "Bugun"
+    },
+    "table": {
+      "rowsPerPage": "Har sahifada",
+      "rowsPerPageLabel": "Har sahifada:",
+      "of": "dan",
+      "search": "Qidirish",
+      "searchPlaceholder": "Qidirish...",
+      "filters": "Filtrlar",
+      "filterOptions": "Filtr sozlamalari",
+      "quickDateFilters": "Tezkor sana filtrlari",
+      "applyFilters": "Qo'llash",
+      "clearFilters": "Tozalash",
+      "all": "Barchasi",
+      "selectDate": "Sana tanlang",
+      "enterValue": "Qiymat kiriting",
+      "noResults": "Natija topilmadi",
+      "empty": "Ma'lumot yo'q",
+      "noOptions": "Variant topilmadi",
+      "scrollMore": "Ko'proq ko'rish uchun aylantiring... (qoldi {{count}})",
+      "actions": "Amallar",
+      "loading": "Yuklanmoqda...",
+      "daily": "Kunlik",
+      "weekly": "Haftalik",
+      "monthly": "Oylik",
+      "yearly": "Yillik",
+      "previous": "Oldingi",
+      "next": "Keyingi",
+      "pageRange": "{{start}}-{{end}} dan {{total}}",
+      "ellipsis": "...",
+      "labelSuffix": "{{label}}:",
+      "emptyValue": "-",
+      "createAction": "+ {{label}}"
+    },
+    "menu": {
+      "open": "Menyuni ochish",
+      "close": "Menyuni yopish",
+      "closeSymbol": "×",
+      "expand": "Yon panelni yoyish",
+      "collapse": "Yon panelni yig'ish"
+    },
+    "panel": {
+      "system": "Tizim",
+      "status": "Holat"
+    },
+    "status": {
+      "ready": "Tayyor"
+    },
+    "themeDark": "Tungi rejim",
+    "themeLight": "Kunduzgi rejim"
+  },
+  "inventory": {
+    "title": "Kitoblar",
+    "addBook": "+ Kitob qo'shish",
+    "searchPlaceholder": "Code yoki kitob nomi bo'yicha qidirish...",
+    "statusAll": "Barcha holatlar",
+    "statusActive": "Faol",
+    "statusInactive": "Nofaol",
+    "clear": "Tozalash",
+    "empty": "Hozircha kitoblar yo'q"
+  },
+  "kirim": {
+    "title": "Tovarlar kirimi",
+    "subtitle": "Omborga kirgan partiyalar va hujjatlar",
+    "newKirim": "+ Yangi kirim",
+    "searchPlaceholder": "Hujjat raqami bo'yicha qidirish...",
+    "empty": "Hozircha kirimlar mavjud emas",
+    "status": {
+      "all": "Barcha holatlar",
+      "draft": "Qoralama",
+      "confirmed": "Tasdiqlangan",
+      "cancelled": "Bekor qilingan"
+    },
+    "table": {
+      "date": "Sana",
+      "docNumber": "Hujjat raqami",
+      "supplier": "Yetkazib beruvchi",
+      "itemCount": "Mahsulotlar soni",
+      "total": "Jami (UZS)",
+      "status": "Holat",
+      "actions": "Amallar"
+    },
+    "actions": {
+      "view": "Ko'rish",
+      "cancel": "Bekor qilish",
+      "delete": "O'chirish",
+      "confirmDelete": "O'chirishni tasdiqlaysizmi?",
+      "confirmCancel": "Bekor qilishni tasdiqlaysizmi?"
+    },
+    "create": {
+      "title": "Yangi kirim",
+      "subtitle": "Kirim hujjati ma'lumotlarini kiriting",
+      "saveAsDraft": "Qoralama sifatida saqlash",
+      "confirmReceipt": "Qabulni tasdiqlash",
+      "back": "Qaytish",
+      "header": {
+        "title": "Umumiy ma'lumotlar",
+        "supplier": "Yetkazib beruvchi",
+        "receivedAt": "Qabul qilish sanasi",
+        "docNumber": "Hujjat raqami",
+        "currency": "Valyuta",
+        "exchangeRate": "Kurs (1 USD = ? UZS)",
+        "totalExtraCost": "Qo'shimcha xarajatlar",
+        "notes": "Izoh",
+        "autoDistribute": "Xarajatni avtomatik taqsimlash"
+      }
+    },
+    "line": {
+      "type": "Tur",
+      "barcode": "Shtrix kod",
+      "item": "Mahsulot",
+      "unit": "O'lchov",
+      "stock": "Qoldiq",
+      "batch": "Partiya",
+      "qty": "Miqdor",
+      "supplierPrice": "Yetk. narxi",
+      "extraPerUnit": "Qo'sh./dona",
+      "incomingPrice": "Kirish narxi",
+      "wholesalePercent": "Ulgu' %",
+      "wholesalePrice": "Ulgu' narxi",
+      "salePrice": "3 narx",
+      "retailPrice": "Chakana narxi",
+      "print": "Chop",
+      "addItem": "+ Mahsulot qo'shish"
+    },
+    "modal": {
+      "title": "Mahsulot qidirish",
+      "searchPlaceholder": "Nom yoki shtrix kod bo'yicha...",
+      "filterAll": "Barchasi",
+      "filterBooks": "Kitoblar",
+      "filterProducts": "Tovarlar",
+      "empty": "Hech narsa topilmadi",
+      "stock": "Qoldiq"
+    },
+    "itemType": {
+      "book": "Kitob",
+      "product": "Tovar"
+    },
+    "unit": {
+      "gram": "Gramm",
+      "dona": "Dona",
+      "qadoq": "Qadoq",
+      "shtuk": "Dona",
+      "upakovka": "Qadoq",
+      "book": "Dona"
+    },
+    "summary": {
+      "totalQty": "Jami miqdor",
+      "totalSupplier": "Yetk. jami",
+      "totalIncoming": "Kirish jami"
+    },
+    "errors": {
+      "draftOnly": "Faqat qoralama hujjatni tahrirlash mumkin",
+      "confirmFailed": "Tasdiqlashda xato yuz berdi",
+      "deleteFailed": "O'chirishda xato yuz berdi"
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "monorepo": true,
+  "compilerOptions": {
+    "deleteOutDir": true
+  },
+  "projects": {
+    "app": {
+      "type": "application",
+      "root": "apps",
+      "entryFile": "main",
+      "sourceRoot": "apps/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/.tsbuildinfo"
+      }
+    },
+    "clients": {
+      "type": "application",
+      "root": "apps/microservices/warehouse/clients",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/warehouse/clients/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/warehouse/clients/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/warehouse/clients/.tsbuildinfo"
+      }
+    },
+    "suppliers": {
+      "type": "application",
+      "root": "apps/microservices/warehouse/suppliers",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/warehouse/suppliers/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/warehouse/suppliers/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/warehouse/suppliers/.tsbuildinfo"
+      }
+    },
+    "core-settings": {
+      "type": "application",
+      "root": "apps/microservices/warehouse/core-settings",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/warehouse/core-settings/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/warehouse/core-settings/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/warehouse/core-settings/.tsbuildinfo"
+      }
+    },
+    "branch": {
+      "type": "application",
+      "root": "apps/microservices/warehouse/branch",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/warehouse/branch/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/warehouse/branch/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/warehouse/branch/.tsbuildinfo"
+      }
+    },
+    "branch-user": {
+      "type": "application",
+      "root": "apps/microservices/branch/branch-user",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/branch/branch-user/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/branch/branch-user/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/branch/branch-user/.tsbuildinfo"
+      }
+    },
+    "branch-movements": {
+      "type": "application",
+      "root": "apps/microservices/branch/branch-movements",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/branch/branch-movements/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/branch/branch-movements/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/branch/branch-movements/.tsbuildinfo"
+      }
+    },
+    "gateway": {
+      "type": "application",
+      "root": "apps/gateway",
+      "entryFile": "main",
+      "sourceRoot": "apps/gateway/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/gateway/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/gateway/.tsbuildinfo"
+      }
+    },
+    "main-warehouse": {
+      "type": "application",
+      "root": "apps/microservices/warehouse/main-warehouse",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/warehouse/main-warehouse/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/warehouse/main-warehouse/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/warehouse/main-warehouse/.tsbuildinfo"
+      }
+    },
+    "pos": {
+      "type": "application",
+      "root": "apps/microservices/warehouse/pos",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/warehouse/pos/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/warehouse/pos/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/warehouse/pos/.tsbuildinfo"
+      }
+    },
+    "branch-pos": {
+      "type": "application",
+      "root": "apps/microservices/branch/branch-pos",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/branch/branch-pos/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/branch/branch-pos/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/branch/branch-pos/.tsbuildinfo"
+      }
+    },
+    "branch-inventory": {
+      "type": "application",
+      "root": "apps/microservices/branch/branch-inventory",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/branch/branch-inventory/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/branch/branch-inventory/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/branch/branch-inventory/.tsbuildinfo"
+      }
+    },
+    "branch-inspection": {
+      "type": "application",
+      "root": "apps/microservices/branch/branch-inspection",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/branch/branch-inspection/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/branch/branch-inspection/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/branch/branch-inspection/.tsbuildinfo"
+      }
+    },
+    "workers": {
+      "type": "application",
+      "root": "apps/microservices/warehouse/workers",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/warehouse/workers/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/warehouse/workers/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/warehouse/workers/.tsbuildinfo"
+      }
+    },
+    "online-shop": {
+      "type": "application",
+      "root": "apps/microservices/warehouse/online-shop",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/warehouse/online-shop/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/warehouse/online-shop/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/warehouse/online-shop/.tsbuildinfo"
+      }
+    },
+    "inspection": {
+      "type": "application",
+      "root": "apps/microservices/warehouse/inspection",
+      "entryFile": "main",
+      "sourceRoot": "apps/microservices/warehouse/inspection/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/microservices/warehouse/inspection/tsconfig.app.json",
+        "tsBuildInfoPath": "apps/microservices/warehouse/inspection/.tsbuildinfo"
+      }
+    }
+  }
+}

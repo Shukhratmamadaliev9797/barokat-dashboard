@@ -1,0 +1,277 @@
+/* libs/ui/src/lib/date-range-picker/date-range-picker.css */
+.bb-date-range-popover {
+  background: #ffffff;
+  opacity: 1;
+  backdrop-filter: none;
+}
+.dark .bb-date-range-popover {
+  background: #141821;
+}
+.bb-date-range-picker {
+  --rdp-accent-color: #ffffff;
+  --rdp-background-color: rgba(255, 255, 255, 0.08);
+}
+.bb-date-range-picker .rdp-months {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+.bb-date-range-picker .rdp-month {
+  position: relative;
+  min-width: 320px;
+}
+.bb-date-range-picker .rdp-month_caption {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.5rem;
+  padding: 0 2.5rem;
+  margin-bottom: 0.5rem;
+  z-index: 1;
+}
+.bb-date-range-picker .rdp-caption_label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  max-width: 100%;
+  text-align: center;
+  white-space: nowrap;
+  font-size: 1rem;
+  line-height: 2rem;
+  font-weight: 600;
+  color: var(--color-title);
+}
+.bb-date-range-picker-month-caption {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.125rem;
+}
+.bb-date-range-picker-trigger-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+.bb-date-range-picker-month-button,
+.bb-date-range-picker-year-button {
+  height: 2rem;
+  min-width: auto;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--color-title);
+  padding: 0 1rem 0 0;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  outline: none;
+  cursor: pointer;
+  text-align: center;
+  box-shadow: none;
+}
+.bb-date-range-picker-year-button {
+  min-width: 3.75rem;
+  padding: 0;
+}
+.bb-date-range-picker-menu {
+  position: absolute;
+  top: calc(100% + 0.4rem);
+  left: 0;
+  z-index: 20;
+  max-height: 15rem;
+  min-width: 100%;
+  overflow-y: auto;
+  border: 1px solid var(--color-slate-border);
+  border-radius: 0.75rem;
+  background: #ffffff;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+  padding: 0.35rem;
+}
+.dark .bb-date-range-picker-menu {
+  background: #141821;
+}
+.bb-date-range-picker-year-menu {
+  min-width: 4.75rem;
+}
+.bb-date-range-picker-menu-item {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--color-title);
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+.bb-date-range-picker-menu-item:hover,
+.bb-date-range-picker-menu-item-active {
+  background: rgba(255, 255, 255, 0.08);
+}
+.bb-date-range-picker .rdp-nav {
+  position: absolute;
+  inset: 0;
+  height: 2.5rem;
+  pointer-events: none;
+}
+.bb-date-range-picker .rdp-button_previous,
+.bb-date-range-picker .rdp-button_next {
+  position: absolute;
+  top: 0.125rem;
+  display: flex;
+  height: 2rem;
+  width: 2rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.375rem;
+  border: 1px solid var(--color-slate-border);
+  background: var(--color-panel);
+  color: var(--color-title);
+  pointer-events: auto;
+  opacity: 1;
+  z-index: 3;
+}
+.bb-date-range-picker .rdp-button_previous {
+  left: 0.125rem;
+}
+.bb-date-range-picker .rdp-button_next {
+  right: 0.125rem;
+}
+.bb-date-range-picker .rdp-button_previous:hover,
+.bb-date-range-picker .rdp-button_next:hover {
+  background: var(--color-panel-strong);
+  color: var(--color-title);
+}
+.bb-date-range-picker .rdp-chevron {
+  width: 1rem;
+  height: 1rem;
+  stroke: currentColor;
+  color: inherit;
+  opacity: 1;
+}
+.dark .bb-date-range-picker .rdp-chevron,
+.dark .bb-date-range-picker .rdp-chevron * {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+.bb-date-range-picker .rdp-weekdays {
+  margin-bottom: 0.5rem;
+}
+.bb-date-range-picker .rdp-weekday {
+  width: 2.5rem;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+.bb-date-range-picker .rdp-day_button {
+  height: 2.5rem;
+  width: 2.5rem;
+  border-radius: 0.5rem;
+  color: var(--color-title);
+}
+.bb-date-range-picker .rdp-week {
+  display: flex;
+}
+.bb-date-range-picker .rdp-day {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+.bb-date-range-picker .rdp-day_button:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+.bb-date-range-picker .rdp-selected .rdp-day_button,
+.bb-date-range-picker .rdp-range_start .rdp-day_button,
+.bb-date-range-picker .rdp-range_end .rdp-day_button {
+  background: #ffffff;
+  color: #09090b;
+}
+.bb-date-range-picker .rdp-range_start .rdp-day_button,
+.bb-date-range-picker .rdp-range_end .rdp-day_button {
+  border-radius: 0.5rem;
+  position: relative;
+  z-index: 1;
+}
+.bb-date-range-picker .rdp-range_middle .rdp-day_button {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--color-title);
+  border-radius: 0;
+}
+.bb-date-range-picker .rdp-outside {
+  opacity: 0.35;
+  color: var(--color-text-muted);
+}
+
+/* libs/ui/src/lib/toast-container/toast-container.css */
+.app-hot-toast-container {
+  width: 360px;
+  max-width: calc(100vw - 1rem);
+}
+.app-hot-toast {
+  --toast-accent: var(--color-blue, #3b82f6);
+  --toast-bg: #ffffff;
+  --toast-text: #0f172a;
+  --toast-border: rgba(15, 23, 42, 0.14);
+  min-height: 52px;
+  border-radius: 0.75rem;
+  border: 1px solid var(--toast-border) !important;
+  border-left: 3px solid var(--toast-accent) !important;
+  background: var(--toast-bg) !important;
+  color: var(--toast-text) !important;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18) !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+  margin-bottom: 0.5rem;
+}
+.app-hot-toast > div {
+  color: var(--toast-text) !important;
+}
+.dark .app-hot-toast {
+  --toast-bg: #1b2230;
+  --toast-text: #e5e7eb;
+  --toast-border: rgba(148, 163, 184, 0.28);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45) !important;
+}
+.app-hot-toast--success {
+  --toast-accent: var(--color-green, #22c55e);
+}
+.app-hot-toast--warning {
+  --toast-accent: var(--color-orange, #f59e0b);
+}
+.app-hot-toast--error {
+  --toast-accent: var(--color-red, #ef4444);
+}
+.app-hot-toast--info {
+  --toast-accent: var(--color-blue, #3b82f6);
+}
+.app-hot-toast--loading {
+  --toast-accent: var(--color-blue, #3b82f6);
+}
+
+/* libs/ui/src/lib/layouts/dashboard-layout.css */
+.sidebar-scroll-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.sidebar-scroll-hidden::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* libs/ui/src/lib/info-list-table/info-list-table.css */
+.info-list-scroll-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.info-list-scroll-hidden::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}

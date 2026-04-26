@@ -1,0 +1,170 @@
+{
+  "app": {
+    "clients": {
+      "customerRefund": {
+        "modalTitle": "Доп. платеж клиента",
+        "info": {
+          "date": "Дата",
+          "user": "Пользователь",
+          "warehouse": "Склад",
+          "usdRate": "Курс (USD)"
+        },
+        "form": {
+          "customerLabel": "Клиент",
+          "customerPlaceholder": "Выберите клиента...",
+          "paymentType": "Тип оплаты",
+          "amount": "Сумма клиента",
+          "note": "Примечание",
+          "cancel": "Отмена",
+          "save": "Сохранить и закрыть"
+        },
+        "messages": {
+          "selectCustomer": "Выберите клиента",
+          "amountInvalid": "Некорректная сумма клиента",
+          "rateMissing": "Курс USD не найден",
+          "saveError": "Ошибка сохранения",
+          "saveSuccess": "Доп. платеж клиента сохранен"
+        },
+        "balance": {
+          "current": {
+            "uzs": "Текущий долг (UZS)",
+            "usd": "Текущий долг (USD)",
+            "card": "Текущий долг (Карта)"
+          },
+          "after": {
+            "uzs": "Долг после изменения (UZS)",
+            "usd": "Долг после изменения (USD)",
+            "card": "Долг после изменения (Карта)"
+          }
+        }
+      },
+      "customerPayment": {
+        "title": "Платеж клиента",
+        "add": "+ новый платеж",
+        "placeholder": "Список платежей и форма создания будут подключены на следующем этапе.",
+        "modalTitle": "Платеж клиента",
+        "info": {
+          "date": "Дата",
+          "user": "Пользователь",
+          "warehouse": "Склад",
+          "usdRate": "Курс (USD)"
+        },
+        "form": {
+          "customerLabel": "Клиент",
+          "customerPlaceholder": "Выберите клиента...",
+          "paymentType": "Тип оплаты",
+          "amount": "Сумма оплаты",
+          "note": "Примечание",
+          "cancel": "Отмена",
+          "save": "Сохранить и закрыть"
+        },
+        "messages": {
+          "selectCustomer": "Выберите клиента",
+          "amountInvalid": "Некорректная сумма оплаты",
+          "rateMissing": "Курс USD не найден",
+          "notConnected": "Сохранение платежей не подключено к бэкенду",
+          "saveSuccess": "Платеж успешно сохранен",
+          "saveError": "Ошибка при сохранении платежа"
+        },
+        "table": {
+          "loading": "Загрузка платежей...",
+          "empty": "Платежи не найдены",
+          "clientUnknown": "Клиент не найден",
+          "columns": {
+            "document": "Документ",
+            "client": "Клиент",
+            "paymentType": "Тип оплаты",
+            "date": "Дата",
+            "amount": "Сумма",
+            "status": "Статус",
+            "note": "Комментарий"
+          },
+          "paymentType": {
+            "som": "Сум",
+            "dollar": "Доллар",
+            "card": "Карта"
+          },
+          "status": {
+            "confirmed": "Подтверждено",
+            "cancelled": "Отменено"
+          }
+        },
+        "balance": {
+          "current": {
+            "uzs": "Текущий долг (UZS)",
+            "usd": "Текущий долг (USD)",
+            "card": "Текущий долг (Карта)"
+          },
+          "after": {
+            "uzs": "Долг после оплаты (UZS)",
+            "usd": "Долг после оплаты (USD)",
+            "card": "Долг после оплаты (Карта)"
+          }
+        }
+      },
+      "balance": {
+        "title": "Данные по долгу",
+        "subtitle": "Движение долга по клиенту",
+        "empty": "Данные по долгу не найдены",
+        "remainingDebt": "Остаток долга",
+        "debtAdded": "Долг увеличен",
+        "debtPaid": "Долг погашен",
+        "txCount": "Количество транзакций",
+        "currency": {
+          "uzs": "Сум (UZS)",
+          "usd": "Доллар (USD)",
+          "card": "Карта (CARD)"
+        }
+      }
+    },
+    "suppliers": {
+      "title": "Поставщики",
+      "add": "+ Добавить поставщика",
+      "createTitle": "Новый поставщик",
+      "back": "Назад",
+      "searchPlaceholder": "Поиск по имени, телефону или адресу...",
+      "empty": "Поставщики не найдены",
+      "open": "Открыть",
+      "viewBalance": "Показать баланс",
+      "detailTitle": "Данные поставщика",
+      "update": "Сохранить",
+      "balanceTitle": "Баланс",
+      "balanceSubtitle": "Сумма по проводкам ledger",
+      "balanceEmpty": "Данные баланса не найдены",
+      "columns": {
+        "name": "Название",
+        "phone": "Телефон",
+        "address": "Адрес",
+        "balanceUzs": "Баланс UZS",
+        "balanceUsd": "Баланс USD",
+        "balanceCard": "Баланс CARD",
+        "actions": "Действия"
+      },
+      "form": {
+        "name": "Название",
+        "telephone": "Телефон",
+        "telephone2": "Доп. телефон",
+        "address": "Адрес",
+        "term": "Срок"
+      },
+      "payment": {
+        "title": "Оплата поставщику",
+        "amount": "Сумма *",
+        "currency": "Валюта *",
+        "method": "Метод оплаты *",
+        "exchangeRate": "Курс доллара *",
+        "date": "Дата",
+        "notes": "Примечание",
+        "notesPlaceholder": "Дополнительное примечание...",
+        "errorAmount": "Введите сумму (больше 0)",
+        "errorExchangeRate": "Введите курс доллара для USD",
+        "errorSave": "Ошибка сохранения платежа",
+        "success": "Платеж успешно сохранен",
+        "methodCashUZS": "Наличные (UZS)",
+        "methodCashUSD": "Наличные (USD)",
+        "methodCard": "Карта",
+        "methodTransfer": "Перевод"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@frontend-nx2/suppliers",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "suppliers",
+    "tags": [
+      "type:app",
+      "scope:suppliers",
+      "app:remote"
+    ]
+  }
+}

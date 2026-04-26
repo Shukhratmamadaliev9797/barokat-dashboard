@@ -1,0 +1,952 @@
+PAGE-BASED COMPOSITE PERMISSIONS
+Updated: 2026-04-05
+
+Sahifa: /, /dashboard, /main-warehouse
+
+1) PERMISSION: "Ilovaga kirish (Core read)"
+Kerakli endpointlar:
+- GET /api/app/access
+
+---
+
+Sahifa: /main-warehouse/inventory, /main-warehouse/inventory/add-book, /main-warehouse/products, /main-warehouse/products/create, /main-warehouse/products/:id/edit, /main-warehouse/products/:id
+
+1) PERMISSION: "Kitoblar va Tovarlar ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/book-variants
+- GET /api/books
+- GET /api/categories
+- GET /api/inventory-batches
+- GET /api/authors
+- GET /api/publishers
+- GET /api/categories?itemType=product
+- GET /api/publishers?itemType=product
+
+2) PERMISSION: "Kitoblar va Tovarlarni tahrirlash"
+Kerakli endpointlar:
+- PATCH /api/book-variants/:id
+- PATCH /api/books/:id
+- GET /api/book-variants/:id
+- GET /api/books/:id
+
+3) PERMISSION: "Kitoblar va Tovarlarda Web/Ilovadan yashirishni yoqish/o'chirish"
+Kerakli endpointlar:
+- PATCH /api/book-variants/:id
+
+4) PERMISSION: "Kitoblar va Tovarlarni hard delete qilish"
+Kerakli endpointlar:
+- GET /api/book-variants/:id/hard-delete-check
+- DELETE /api/book-variants/:id/hard-delete
+
+5) PERMISSION: "Yangi Kitob va Tovar qo'shish (variant qo'shish bilan birga)"
+Kerakli endpointlar:
+- GET /api/authors
+- POST /api/authors
+- POST /api/authors/upload-image
+- GET /api/publishers
+- POST /api/publishers
+- GET /api/languages
+- POST /api/languages
+- GET /api/categories
+- POST /api/categories
+- GET /api/books
+- POST /api/books
+- GET /api/book-variants
+- POST /api/book-variants
+- POST /api/book-variants/upload-image
+- GET /api/book-variants/:id
+- GET /api/books/:id
+- GET /api/authors/:id
+- GET /api/categories/:id
+
+Texnik rollback (xatoda ortga qaytarish):
+- DELETE /api/publishers/:id
+- DELETE /api/languages/:id
+- DELETE /api/categories/:id
+- DELETE /api/books/:id
+
+---
+
+Sahifa: /main-warehouse/branches/info
+
+1) PERMISSION: "Filliallar ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/branches
+
+2) PERMISSION: "Yangi fillial qo'shish"
+Kerakli endpointlar:
+- POST /api/branches
+
+3) PERMISSION: "Fillial ma'lumotini ko'rish"
+Kerakli endpointlar:
+- GET /api/branches/:id
+
+4) PERMISSION: "Fillialni tahrirlash"
+Kerakli endpointlar:
+- PATCH /api/branches/:id
+- GET /api/branches/:id
+
+5) PERMISSION: "Fillialni hard delete qilish"
+Kerakli endpointlar:
+- GET /api/branches/:id/hard-delete-check
+- DELETE /api/branches/:id/hard-delete
+
+---
+
+Sahifa: /main-warehouse/branches/inventory va /main-warehouse/branches/inventory/:id
+
+1) PERMISSION: "Fillial inventarini ko'rish"
+Kerakli endpointlar:
+- GET /api/branches
+- GET /api/branches/:id
+- GET /api/branches/:id/inventory
+
+2) PERMISSION: "Fillial inventarida sotish narxlarini tahrirlash"
+Kerakli endpointlar:
+- PATCH /api/branches/:branchId/inventory-line/:lineId
+
+---
+
+Sahifa: /main-warehouse/branches/orders, /main-warehouse/branches/orders/new, /main-warehouse/branches/orders/:orderId, /main-warehouse/branches/orders/:orderId/edit
+
+1) PERMISSION: "Fillial buyurtmalarini ko'rish"
+Kerakli endpointlar:
+- GET /api/branches
+- GET /api/branches/:branchId/replenishment-requests
+
+2) PERMISSION: "Fillial buyurtmasi tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/replenishment-requests/:id
+- GET /api/branches/:id
+- GET /api/users/:id
+- GET /api/book-variants/:id
+- GET /api/book-variants/search
+- GET /api/books/:id
+- GET /api/auth/me
+
+3) PERMISSION: "Yangi fillial buyurtmasi yaratish"
+Kerakli endpointlar:
+- GET /api/branches
+- GET /api/book-variants/search
+- POST /api/branches/:branchId/replenishment-requests
+- POST /api/replenishment-requests/:id/approve
+- GET /api/auth/me
+
+4) PERMISSION: "Fillial buyurtmasini tahrirlash"
+Kerakli endpointlar:
+- GET /api/replenishment-requests/:id
+- GET /api/branches/:id
+- GET /api/book-variants/search
+- GET /api/book-variants/:id
+- GET /api/books/:id
+- GET /api/users/:id
+- PATCH /api/replenishment-requests/:id
+
+5) PERMISSION: "Fillial buyurtmasi statusini boshqarish"
+Kerakli endpointlar:
+- POST /api/replenishment-requests/:id/approve
+- POST /api/replenishment-requests/:id/reject
+- POST /api/replenishment-requests/:id/cancel
+- POST /api/replenishment-requests/:id/submit
+- POST /api/replenishment-requests/:id/delivered
+
+6) PERMISSION: "Fillial buyurtmasini arxivlash"
+Kerakli endpointlar:
+- DELETE /api/replenishment-requests/:id
+
+---
+
+Sahifa: /main-warehouse/branches/transfers, /main-warehouse/branches/transfers/new, /main-warehouse/branches/transfers/:transferId, /main-warehouse/branches/transfers/:transferId/edit
+
+1) PERMISSION: "Fillial o'tkazmalarini ko'rish"
+Kerakli endpointlar:
+- GET /api/branches
+- GET /api/branches/:branchId/warehouse-transfers
+
+2) PERMISSION: "Fillial o'tkazmasi tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/warehouse-transfers/:id
+- GET /api/branches/:branchId/warehouse-transfers
+
+3) PERMISSION: "Yangi fillial o'tkazmasi yaratish"
+Kerakli endpointlar:
+- GET /api/branches
+- GET /api/auth/me
+- GET /api/book-variants/search
+- POST /api/branches/:branchId/warehouse-transfers
+
+4) PERMISSION: "Fillial o'tkazmasini tahrirlash"
+Kerakli endpointlar:
+- GET /api/warehouse-transfers/:id
+- GET /api/auth/me
+- GET /api/book-variants/search
+- PATCH /api/warehouse-transfers/:id
+
+5) PERMISSION: "Fillial o'tkazmasini bekor qilish"
+Kerakli endpointlar:
+- POST /api/warehouse-transfers/:id/cancel
+
+6) PERMISSION: "Fillial o'tkazmasini arxivlash"
+Kerakli endpointlar:
+- DELETE /api/warehouse-transfers/:id
+
+---
+
+Sahifa: /main-warehouse/branches/payments
+
+1) PERMISSION: "Fillial to'lovlarini ko'rish"
+Kerakli endpointlar:
+- GET /api/branches
+- GET /api/branches/payments/list
+- GET /api/branches/payments
+
+2) PERMISSION: "Fillial to'lovi tafsiloti va balansini ko'rish"
+Kerakli endpointlar:
+- GET /api/branches/:id/balance
+- GET /api/auth/me
+- GET /api/exchange-rates/current?baseCurrency=USD&quoteCurrency=UZS
+
+3) PERMISSION: "Yangi fillial to'lovi qo'shish"
+Kerakli endpointlar:
+- POST /api/branches/payments
+
+4) PERMISSION: "Fillial to'lovini tahrirlash"
+Kerakli endpointlar:
+- PATCH /api/branches/payments/:id
+
+5) PERMISSION: "Fillial to'lovini o'chirish"
+Kerakli endpointlar:
+- DELETE /api/branches/payments/:id
+
+---
+
+Sahifa: /main-warehouse/branches/workers, /main-warehouse/branches/workers/create, /main-warehouse/branches/workers/:workerId/edit
+
+1) PERMISSION: "Fillial hodimlarini ko'rish"
+Kerakli endpointlar:
+- GET /api/branches
+- GET /api/users?page=1&take=500&branchId=:branchId
+- GET /api/users/:id
+
+2) PERMISSION: "Yangi fillial hodimi yaratish"
+Kerakli endpointlar:
+- GET /api/branches
+- GET /api/permissions?page=1&take=1000
+- GET /api/roles
+- POST /api/roles
+- PATCH /api/roles/:id
+- POST /api/users
+- PUT /api/users/:id/branches
+
+3) PERMISSION: "Fillial hodimini tahrirlash"
+Kerakli endpointlar:
+- GET /api/users/:id
+- PATCH /api/users/:id
+- PUT /api/users/:id/branches
+
+4) PERMISSION: "Fillial hodimini ishdan bo'shatish"
+Kerakli endpointlar:
+- PATCH /api/users/:id
+
+5) PERMISSION: "Fillial hodimini o'chirish"
+Kerakli endpointlar:
+- GET /api/users/:id/hard-delete-check
+- DELETE /api/users/:id
+
+---
+
+Sahifa: /online-shop/orders, /online-shop/orders/:orderId, /main-warehouse/online-shop/orders, /main-warehouse/online-shop/orders/:orderId
+
+1) PERMISSION: "Onlayn buyurtmalarni ko'rish"
+Kerakli endpointlar:
+- GET /api/online-orders?page=1&limit=100
+
+2) PERMISSION: "Onlayn buyurtma tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/online-orders/:id
+
+3) PERMISSION: "Onlayn buyurtma statusini boshqarish"
+Kerakli endpointlar:
+- POST /api/online-orders/public/:id/confirm-payment
+- POST /api/online-orders/:id/deliver
+- POST /api/online-orders/public/:id/cancel
+
+4) PERMISSION: "Onlayn buyurtmani arxivlash"
+Kerakli endpointlar:
+- POST /api/online-orders/:id/archive
+
+5) PERMISSION: "Onlayn buyurtma qaytarish so'rovini boshqarish"
+Kerakli endpointlar:
+- GET /api/online-orders/:orderId/refunds
+- POST /api/online-orders/:orderId/refunds/:refundId/process
+
+---
+
+Sahifa: /online-shop/users, /main-warehouse/online-shop/users
+
+1) PERMISSION: "Onlayn foydalanuvchilarni ko'rish"
+Kerakli endpointlar:
+- GET /api/online-clients
+
+2) PERMISSION: "Yangi onlayn foydalanuvchi qo'shish"
+Kerakli endpointlar:
+- POST /api/online-clients
+
+3) PERMISSION: "Onlayn foydalanuvchini doimiy foydalanuvchiga o'tkazish"
+Kerakli endpointlar:
+- PATCH /api/online-clients/:id
+
+---
+
+Sahifa: /online-shop/extra-requests, /main-warehouse/online-shop/extra-requests
+
+1) PERMISSION: "Qo'shimcha so'rovlarni ko'rish"
+Kerakli endpointlar:
+- GET /api/online-contact-messages?take=100&skip=0
+
+2) PERMISSION: "Qo'shimcha so'rov statusini yangilash"
+Kerakli endpointlar:
+- POST /api/online-contact-messages/:id/status
+
+---
+
+Sahifa: /online-shop/refunds, /main-warehouse/online-shop/refunds, /online-shop/refunds/:refundId/orders/:orderId
+
+1) PERMISSION: "Onlayn qaytarish so'rovlarini ko'rish"
+Kerakli endpointlar:
+- GET /api/online-orders?page=1&limit=100
+- GET /api/online-orders/:orderId/refunds
+
+2) PERMISSION: "Onlayn qaytarish so'rovini boshqarish"
+Kerakli endpointlar:
+- POST /api/online-orders/:orderId/refunds/:refundId/process
+
+---
+
+Sahifa: /online-shop/comments, /main-warehouse/online-shop/comments
+
+1) PERMISSION: "Onlayn sharhlarni ko'rish"
+Kerakli endpointlar:
+- GET /api/online-book-comments?status=:status&take=100&skip=0
+
+2) PERMISSION: "Onlayn sharh statusini boshqarish"
+Kerakli endpointlar:
+- POST /api/online-book-comments/:id/status
+
+3) PERMISSION: "Onlayn sharhni arxivlash"
+Kerakli endpointlar:
+- POST /api/online-book-comments/:id/archive
+
+---
+
+Sahifa: /suppliers, /suppliers/new, /suppliers/:id, /suppliers/:id/edit, /main-warehouse/suppliers, /main-warehouse/suppliers/new, /main-warehouse/suppliers/:id, /main-warehouse/suppliers/:id/edit
+
+1) PERMISSION: "Ta'minotchilar ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/suppliers
+
+2) PERMISSION: "Ta'minotchi tafsiloti va balansini ko'rish"
+Kerakli endpointlar:
+- GET /api/suppliers/:id
+- GET /api/suppliers/:id/read
+- GET /api/suppliers/:id/balance
+- GET /api/suppliers/:id/reconciliation
+
+3) PERMISSION: "Yangi ta'minotchi qo'shish"
+Kerakli endpointlar:
+- POST /api/suppliers
+
+4) PERMISSION: "Ta'minotchini tahrirlash"
+Kerakli endpointlar:
+- PATCH /api/suppliers/:id
+
+5) PERMISSION: "Ta'minotchini hard delete qilish"
+Kerakli endpointlar:
+- GET /api/suppliers/:id/hard-delete-check
+- DELETE /api/suppliers/:id/hard-delete
+
+6) PERMISSION: "Ta'minotchi sahifasidan tezkor to'lov qo'shish"
+Kerakli endpointlar:
+- GET /api/exchange-rates/current?baseCurrency=USD&quoteCurrency=UZS
+- POST /api/suppliers/:id/payments
+
+---
+
+Sahifa: /suppliers/incoming, /suppliers/incoming/yangi, /suppliers/incoming/:id, /suppliers/incoming/:id/edit, /main-warehouse/suppliers/incoming, /main-warehouse/suppliers/incoming/yangi, /main-warehouse/suppliers/incoming/:id, /main-warehouse/suppliers/incoming/:id/edit
+
+1) PERMISSION: "Ta'minotchi kirimlari ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/purchase-receipts?page=1&limit=100
+- GET /api/suppliers
+
+2) PERMISSION: "Ta'minotchi kirimi tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/purchase-receipts/:id
+- GET /api/suppliers/:id
+- GET /api/book-variants
+- GET /api/books
+- GET /api/users/:id
+
+3) PERMISSION: "Yangi ta'minotchi kirimi qo'shish"
+Kerakli endpointlar:
+- GET /api/suppliers
+- POST /api/suppliers
+- GET /api/book-variants/search-incoming?q=:q&limit=50&offset=:offset
+- POST /api/purchase-receipts
+
+4) PERMISSION: "Ta'minotchi kirimini tahrirlash"
+Kerakli endpointlar:
+- GET /api/purchase-receipts/:id/edit-check
+- GET /api/purchase-receipts/:id
+- GET /api/suppliers/:id
+- GET /api/book-variants
+- GET /api/books
+- PATCH /api/purchase-receipts/:id
+
+5) PERMISSION: "Ta'minotchi kirimini o'chirish"
+Kerakli endpointlar:
+- GET /api/purchase-receipts/:id/delete-check
+- DELETE /api/purchase-receipts/:id
+
+---
+
+Sahifa: /suppliers/discounts, /suppliers/discounts/new, /suppliers/discounts/:id, /suppliers/discounts/:id/edit, /main-warehouse/suppliers/discounts, /main-warehouse/suppliers/discounts/new, /main-warehouse/suppliers/discounts/:id, /main-warehouse/suppliers/discounts/:id/edit
+
+1) PERMISSION: "Ta'minotchi chegirmalari ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/supplier-discounts?page=1&limit=100
+- GET /api/suppliers
+
+2) PERMISSION: "Ta'minotchi chegirmasi tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/supplier-discounts/:id
+- GET /api/purchase-receipts/:id
+- GET /api/book-variants/:id
+- GET /api/books/:id
+
+3) PERMISSION: "Yangi ta'minotchi chegirmasi qo'shish"
+Kerakli endpointlar:
+- GET /api/suppliers
+- GET /api/purchase-receipts?page=1&limit=100&supplierId=:supplierId
+- GET /api/purchase-receipts/:id
+- GET /api/book-variants/:id
+- GET /api/books/:id
+- POST /api/supplier-discounts
+
+4) PERMISSION: "Ta'minotchi chegirmasini tahrirlash"
+Kerakli endpointlar:
+- GET /api/supplier-discounts/:id
+- GET /api/suppliers
+- GET /api/purchase-receipts?page=1&limit=100&supplierId=:supplierId
+- GET /api/purchase-receipts/:id
+- GET /api/book-variants/:id
+- GET /api/books/:id
+- PUT /api/supplier-discounts/:id
+
+5) PERMISSION: "Ta'minotchi chegirmasini o'chirish"
+Kerakli endpointlar:
+- DELETE /api/supplier-discounts/:id
+
+---
+
+Sahifa: /suppliers/returns, /suppliers/returns/new, /suppliers/returns/:id, /suppliers/returns/:id/edit, /main-warehouse/suppliers/returns, /main-warehouse/suppliers/returns/new, /main-warehouse/suppliers/returns/:id, /main-warehouse/suppliers/returns/:id/edit
+
+1) PERMISSION: "Ta'minotchiga tovar qaytarish ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/supplier-returns?page=1&limit=100
+- GET /api/suppliers
+- GET /api/supplier-returns/:id
+
+2) PERMISSION: "Ta'minotchiga tovar qaytarish tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/supplier-returns/:id
+- GET /api/suppliers
+
+3) PERMISSION: "Yangi ta'minotchiga tovar qaytarish qo'shish"
+Kerakli endpointlar:
+- GET /api/suppliers
+- GET /api/purchase-receipts?page=1&limit=100&supplierId=:supplierId
+- GET /api/purchase-receipts/:id
+- GET /api/book-variants/search?q=:q&limit=50
+- GET /api/book-variants/:id
+- POST /api/supplier-returns
+
+4) PERMISSION: "Ta'minotchiga tovar qaytarishni tahrirlash"
+Kerakli endpointlar:
+- GET /api/supplier-returns/:id
+- GET /api/suppliers
+- GET /api/purchase-receipts?page=1&limit=100&supplierId=:supplierId
+- GET /api/purchase-receipts/:id
+- GET /api/book-variants/search?q=:q&limit=50
+- GET /api/book-variants/:id
+- PATCH /api/supplier-returns/:id
+
+5) PERMISSION: "Ta'minotchiga tovar qaytarishni o'chirish"
+Kerakli endpointlar:
+- DELETE /api/supplier-returns/:id
+
+---
+
+Sahifa: /suppliers/payments-in, /main-warehouse/suppliers/payments-in
+
+1) PERMISSION: "Ta'minotchidan to'lovlar ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/suppliers
+- GET /api/suppliers/ledger/payments?page=1&limit=200&direction=DEBIT
+
+2) PERMISSION: "Ta'minotchidan to'lov qo'shish"
+Kerakli endpointlar:
+- GET /api/suppliers
+- GET /api/exchange-rates/current?baseCurrency=USD&quoteCurrency=UZS
+- POST /api/suppliers/:supplierId/payments
+
+3) PERMISSION: "Ta'minotchidan to'lovni tahrirlash"
+Kerakli endpointlar:
+- GET /api/suppliers
+- GET /api/exchange-rates/current?baseCurrency=USD&quoteCurrency=UZS
+- PATCH /api/suppliers/payments/:id
+
+4) PERMISSION: "Ta'minotchidan to'lovni o'chirish"
+Kerakli endpointlar:
+- DELETE /api/suppliers/payments/:id
+
+---
+
+Sahifa: /suppliers/payments-out, /main-warehouse/suppliers/payments-out
+
+1) PERMISSION: "Ta'minotchiga to'lovlar ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/suppliers
+- GET /api/suppliers/ledger/payments?page=1&limit=200&direction=CREDIT
+
+2) PERMISSION: "Ta'minotchiga to'lov qo'shish"
+Kerakli endpointlar:
+- GET /api/suppliers
+- GET /api/exchange-rates/current?baseCurrency=USD&quoteCurrency=UZS
+- POST /api/suppliers/:supplierId/payments
+
+3) PERMISSION: "Ta'minotchiga to'lovni tahrirlash"
+Kerakli endpointlar:
+- GET /api/suppliers
+- GET /api/exchange-rates/current?baseCurrency=USD&quoteCurrency=UZS
+- PATCH /api/suppliers/payments/:id
+
+4) PERMISSION: "Ta'minotchiga to'lovni o'chirish"
+Kerakli endpointlar:
+- DELETE /api/suppliers/payments/:id
+
+---
+
+Sahifa: /clients/clients, /clients/clients/new, /clients/clients/:id, /clients/clients/:id/edit, /main-warehouse/clients/clients, /main-warehouse/clients/clients/new, /main-warehouse/clients/clients/:id, /main-warehouse/clients/clients/:id/edit
+
+1) PERMISSION: "Xaridorlar ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/clients
+- GET /api/users?page=1&take=100
+- GET /api/users/:id/branches
+
+2) PERMISSION: "Xaridor tafsiloti, balansi va akt-sverkasini ko'rish"
+Kerakli endpointlar:
+- GET /api/clients/:id
+- GET /api/clients/:id/balance
+- GET /api/clients/:id/akt-sverka
+
+3) PERMISSION: "Yangi xaridor qo'shish"
+Kerakli endpointlar:
+- GET /api/users?page=1&take=100
+- GET /api/users/:id/branches
+- POST /api/clients
+
+4) PERMISSION: "Xaridorni tahrirlash"
+Kerakli endpointlar:
+- GET /api/clients/:id
+- GET /api/users?page=1&take=100
+- GET /api/users/:id/branches
+- PATCH /api/clients/:id
+
+5) PERMISSION: "Xaridorga hodim biriktirish/almashtirish"
+Kerakli endpointlar:
+- GET /api/users?page=1&take=100
+- GET /api/users/:id/branches
+- PATCH /api/clients/:id
+
+6) PERMISSION: "Xaridorni hard delete qilish"
+Kerakli endpointlar:
+- GET /api/clients/:id/hard-delete-check
+- DELETE /api/clients/:id/hard-delete
+
+7) PERMISSION: "Xaridor sahifasidan tezkor xaridor to'lovi qo'shish"
+Kerakli endpointlar:
+- POST /api/customer-payments
+
+8) PERMISSION: "Xaridor sahifasidan tezkor qo'shimcha qarz qo'shish"
+Kerakli endpointlar:
+- POST /api/customer-refunds
+
+---
+
+Sahifa: /clients/customer-refunds, /main-warehouse/clients/customer-refunds
+
+1) PERMISSION: "Xaridor qo'shimcha qarzlari ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/customer-refunds?page=1&limit=100
+
+2) PERMISSION: "Xaridor qo'shimcha qarz qo'shish"
+Kerakli endpointlar:
+- GET /api/clients
+- GET /api/clients/:id
+- GET /api/exchange-rates/current?baseCurrency=USD&quoteCurrency=UZS
+- POST /api/customer-refunds
+
+3) PERMISSION: "Xaridor qo'shimcha qarzni tahrirlash"
+Kerakli endpointlar:
+- GET /api/clients
+- GET /api/clients/:id
+- GET /api/exchange-rates/current?baseCurrency=USD&quoteCurrency=UZS
+- PATCH /api/customer-refunds/:id
+
+4) PERMISSION: "Xaridor qo'shimcha qarzni o'chirish"
+Kerakli endpointlar:
+- DELETE /api/customer-refunds/:id
+
+---
+
+Sahifa: /clients/customer-payments, /main-warehouse/clients/customer-payments
+
+1) PERMISSION: "Xaridordan to'lovlar ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/customer-payments?page=1&limit=100
+
+2) PERMISSION: "Xaridordan to'lov qo'shish"
+Kerakli endpointlar:
+- GET /api/clients
+- GET /api/clients/:id
+- GET /api/exchange-rates/current?baseCurrency=USD&quoteCurrency=UZS
+- POST /api/customer-payments
+
+3) PERMISSION: "Xaridordan to'lovni tahrirlash"
+Kerakli endpointlar:
+- GET /api/clients
+- GET /api/clients/:id
+- GET /api/exchange-rates/current?baseCurrency=USD&quoteCurrency=UZS
+- PATCH /api/customer-payments/:id
+
+4) PERMISSION: "Xaridordan to'lovni o'chirish"
+Kerakli endpointlar:
+- DELETE /api/customer-payments/:id
+
+---
+
+Sahifa: /main-warehouse/inspection/inventory, /main-warehouse/inspection/inventory/yangi, /main-warehouse/inspection/inventory/:id
+
+1) PERMISSION: "Inventarizatsiya ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/inventory-documents?page=1&limit=100
+
+2) PERMISSION: "Inventarizatsiya tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/inventory-documents/:id
+
+3) PERMISSION: "Yangi inventarizatsiya qo'shish"
+Kerakli endpointlar:
+- GET /api/book-variants/search?q=:q&limit=50
+- POST /api/inventory-documents
+
+---
+
+Sahifa: /main-warehouse/inspection/payments/cash-flow, /main-warehouse/inspection/payments/cash-flow/new, /main-warehouse/inspection/payments/cash-flow/:id/edit
+
+1) PERMISSION: "Kassa kirim-chiqim ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/cash-flows?page=1&limit=200
+- GET /api/cash-flows?page=1&limit=200&dateFrom=:dateFrom&dateTo=:dateTo
+
+2) PERMISSION: "Kassa kirim-chiqim tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/cash-flows/:id
+
+3) PERMISSION: "Kassa kirim-chiqim hujjati qo'shish"
+Kerakli endpointlar:
+- POST /api/cash-flows
+
+4) PERMISSION: "Kassa kirim-chiqim hujjatini tahrirlash"
+Kerakli endpointlar:
+- GET /api/cash-flows/:id
+- PATCH /api/cash-flows/:id
+
+5) PERMISSION: "Kassa kirim-chiqim hujjatini o'chirish"
+Kerakli endpointlar:
+- DELETE /api/cash-flows/:id
+
+---
+
+Sahifa: /clients/customer-akt-sverka, /clients/customer-akt-sverka/:id, /main-warehouse/clients/customer-akt-sverka, /main-warehouse/clients/customer-akt-sverka/:id
+
+1) PERMISSION: "Xaridor akt-sverkasi ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/clients
+
+2) PERMISSION: "Xaridor akt-sverkasi tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/clients/:id
+- GET /api/clients/:id/akt-sverka?dateFrom=:dateFrom&dateTo=:dateTo
+- GET /api/financial-transactions?financialAccountId=:accountId&page=1&limit=200&dateFrom=:dateFrom&dateTo=:dateTo
+
+---
+
+Sahifa: /suppliers/akt-sverka, /suppliers/akt-sverka/:id, /main-warehouse/suppliers/akt-sverka, /main-warehouse/suppliers/akt-sverka/:id
+
+1) PERMISSION: "Ta'minotchi akt-sverkasi ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/suppliers
+
+2) PERMISSION: "Ta'minotchi akt-sverkasi tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/suppliers/:id
+- GET /api/suppliers/:id/reconciliation
+- GET /api/financial-transactions?financialAccountId=:accountId&page=1&limit=200&dateFrom=:dateFrom&dateTo=:dateTo
+
+---
+
+Sahifa: /main-warehouse/reports/branch-akt-sverka, /main-warehouse/reports/branch-akt-sverka/:id
+
+1) PERMISSION: "Fillial akt-sverkasi ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/branches
+
+2) PERMISSION: "Fillial akt-sverkasi tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/branches
+- GET /api/branches/:id
+- GET /api/financial-transactions?branchId=:id&page=1&limit=200
+
+---
+
+Sahifa: /main-warehouse/product-akt-sverka, /main-warehouse/product-akt-sverka/:id
+
+1) PERMISSION: "Mahsulot akt-sverkasi ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/book-variants
+- GET /api/books
+- GET /api/inventory-batches
+- GET /api/stock-lots
+
+2) PERMISSION: "Mahsulot akt-sverkasi tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/book-variants/:id
+- GET /api/books/:id
+- GET /api/reports/product-akt-sverka?bookVariantId=:id&dateFrom=:dateFrom&dateTo=:dateTo&warehouseId=1
+
+---
+
+Sahifa: /main-warehouse/reports/worker-akt-sverka, /main-warehouse/reports/worker-akt-sverka/:id
+
+1) PERMISSION: "Hodim akt-sverkasi ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/worker-akt-sverka/workers?page=1&take=200
+- GET /api/worker-akt-sverka/workers?page=1&take=200&q=:q
+
+2) PERMISSION: "Hodim akt-sverkasi tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/worker-akt-sverka/workers?page=1&take=200
+- GET /api/worker-akt-sverka/workers/:id?dateFrom=:dateFrom&dateTo=:dateTo
+
+---
+
+Sahifa: /main-warehouse/product-turnover
+
+1) PERMISSION: "Mahsulotlar aylanmasi hisobotini ko'rish"
+Kerakli endpointlar:
+- GET /api/reports/product-turnover?warehouseId=1&dateFrom=:dateFrom&dateTo=:dateTo&priceType=:priceType&currency=:currency&page=1&limit=200
+
+---
+
+Sahifa: /main-warehouse/reports/inventory
+
+1) PERMISSION: "Mahsulot qoldig'i hisobotini ko'rish"
+Kerakli endpointlar:
+- GET /api/reports/inventory-balance?page=1&limit=500&dateFrom=:dateFrom&dateTo=:dateTo&warehouseId=:warehouseId&priceType=:priceType&currency=:currency&productQuery=:productQuery
+
+---
+
+Sahifa: /main-warehouse/reports/products-list
+
+1) PERMISSION: "Mahsulotlar ro'yxati hisobotini ko'rish"
+Kerakli endpointlar:
+- GET /api/book-variants/search?q=:q&limit=50&offset=:offset&hasIncoming=false
+- GET /api/book-variants
+
+---
+
+Sahifa: /main-warehouse/reports/supplier-product-turnover
+
+1) PERMISSION: "Ta'minotchi tovar aylanmasi hisobotini ko'rish"
+Kerakli endpointlar:
+- GET /api/reports/supplier-product-turnover?page=1&limit=500&dateFrom=:dateFrom&dateTo=:dateTo&supplierQuery=:supplierQuery&productQuery=:productQuery
+
+---
+
+Sahifa: /clients/customer-turnover, /main-warehouse/clients/customer-turnover
+
+1) PERMISSION: "Xaridor oboroti hisobotini ko'rish"
+Kerakli endpointlar:
+- GET /api/clients
+- GET /api/clients/:id/akt-sverka?dateFrom=:dateFrom&dateTo=:dateTo
+
+---
+
+Sahifa: /main-warehouse/reports/transfer-profit
+
+1) PERMISSION: "O'tkazma foydasi hisobotini ko'rish"
+Kerakli endpointlar:
+- GET /api/branches
+- GET /api/replenishment-requests/transfer-profit-snapshots?branchId=:branchId&dateFrom=:dateFrom&dateTo=:dateTo
+
+---
+
+Sahifa: /main-warehouse/reports/net-profit
+
+1) PERMISSION: "Sof foyda hisobotini ko'rish"
+Kerakli endpointlar:
+- GET /api/pos/net-profit?dateFrom=:dateFrom&dateTo=:dateTo&productQ=:productQ&customerQ=:customerQ
+
+---
+
+Sahifa: /main-warehouse/reports/sales-register
+
+1) PERMISSION: "Savdo reestir hisobotini ko'rish"
+Kerakli endpointlar:
+- GET /api/reports/sales-register?page=1&limit=200&dateFrom=:dateFrom&dateTo=:dateTo&branchId=:branchId
+
+---
+
+Sahifa: /main-warehouse/reports/cashbook
+
+1) PERMISSION: "Kassa kitobi hisobotini ko'rish"
+Kerakli endpointlar:
+- GET /api/reports/cashbook?page=1&limit=200&dateFrom=:dateFrom&dateTo=:dateTo
+
+---
+
+Sahifa: /main-warehouse/reports/cash-flow
+
+1) PERMISSION: "Kassa kirim-chiqim hisobotini ko'rish"
+Kerakli endpointlar:
+- GET /api/cash-flows?page=1&limit=200&dateFrom=:dateFrom&dateTo=:dateTo
+
+---
+
+Sahifa: /workers/users, /workers/users/create, /workers/users/:id, /workers/users/:id/edit
+
+1) PERMISSION: "Hodimlar ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/users?page=1&take=500&scope=warehouse
+- GET /api/roles
+
+2) PERMISSION: "Hodim tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/users/:id
+- GET /api/advance-payments/employee/:id/cycles
+
+3) PERMISSION: "Yangi hodim qo'shish"
+Kerakli endpointlar:
+- GET /api/roles
+- POST /api/users
+
+4) PERMISSION: "Hodimni tahrirlash"
+Kerakli endpointlar:
+- GET /api/users/:id
+- GET /api/roles
+- PATCH /api/users/:id
+
+5) PERMISSION: "Hodimni ishdan bo'shatish"
+Kerakli endpointlar:
+- PATCH /api/users/:id
+
+6) PERMISSION: "Hodimni hard delete qilish"
+Kerakli endpointlar:
+- GET /api/users/:id/hard-delete-check
+- DELETE /api/users/:id
+
+---
+
+Sahifa: /workers/advance-payment
+
+1) PERMISSION: "Hodimga to'lovlar ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/advance-payments?page=1&take=200
+
+2) PERMISSION: "Hodimga to'lov qo'shish"
+Kerakli endpointlar:
+- GET /api/auth/me
+- GET /api/users?page=1&take=500&scope=warehouse
+- GET /api/advance-payments/employee/:employeeId/summary?at=:isoDate
+- POST /api/advance-payments
+
+3) PERMISSION: "Hodim to'lovini tahrirlash"
+Kerakli endpointlar:
+- GET /api/auth/me
+- GET /api/users?page=1&take=500&scope=warehouse
+- GET /api/advance-payments/employee/:employeeId/summary?at=:isoDate
+- PATCH /api/advance-payments/:id
+
+4) PERMISSION: "Hodim to'lovini o'chirish"
+Kerakli endpointlar:
+- DELETE /api/advance-payments/:id
+
+---
+
+Sahifa: /workers/roles, /workers/roles/create, /workers/roles/:id
+
+1) PERMISSION: "Rollar ro'yxatini ko'rish"
+Kerakli endpointlar:
+- GET /api/roles
+- GET /api/users?page=1&take=500&scope=warehouse
+
+2) PERMISSION: "Yangi rol qo'shish"
+Kerakli endpointlar:
+- GET /api/permissions?page=1&take=1000
+- POST /api/roles
+
+3) PERMISSION: "Rol tafsilotini ko'rish"
+Kerakli endpointlar:
+- GET /api/roles/:id
+- GET /api/permissions?page=1&take=1000
+- GET /api/users?page=1&take=500&scope=warehouse
+
+4) PERMISSION: "Rol permissionlarini tahrirlash"
+Kerakli endpointlar:
+- PATCH /api/roles/:id
+
+5) PERMISSION: "Rolni o'chirish"
+Kerakli endpointlar:
+- DELETE /api/roles/:id
+
+---
+
+Sahifa: /core-settings/exchange-rates
+
+1) PERMISSION: "Valyuta kurslarini ko'rish"
+Kerakli endpointlar:
+- GET /api/exchange-rates/current?baseCurrency=USD&quoteCurrency=UZS
+- GET /api/exchange-rates/history?baseCurrency=USD&quoteCurrency=UZS&page=1&limit=100
+
+2) PERMISSION: "Valyuta kursini yangilash"
+Kerakli endpointlar:
+- PATCH /api/exchange-rates/current?baseCurrency=USD&quoteCurrency=UZS
+
+3) PERMISSION: "Valyuta kursi tarixidan yozuvni o'chirish"
+Kerakli endpointlar:
+- DELETE /api/exchange-rates/:id
+
+---
+
+Sahifa: /core-settings/check-template
+
+1) PERMISSION: "Chek shablonini ko'rish"
+Kerakli endpointlar:
+- GET /api/pos/receipt-template?warehouseId=:warehouseId
+
+2) PERMISSION: "Chek shablonini saqlash"
+Kerakli endpointlar:
+- PUT /api/pos/receipt-template?warehouseId=:warehouseId

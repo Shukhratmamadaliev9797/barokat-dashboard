@@ -1,0 +1,444 @@
+x-backend-service: &backend-service
+  image: barakot-book-backend:latest
+  restart: always
+  env_file:
+    - path: ./backend/.env
+      required: false
+    - path: ./backend/.env.docker
+      required: false
+
+x-frontend-service: &frontend-service
+  image: barakot-book-frontend:latest
+  restart: always
+
+x-backend-cors-env: &backend-cors-env
+  CORS_ORIGIN: http://localhost:4200,http://127.0.0.1:4200,http://localhost:8000,http://localhost:8001,http://localhost:8002,http://localhost:8003,http://localhost:8004,http://localhost:8005,http://localhost:8006,http://localhost:8007,http://localhost:8008,http://localhost:8009,http://localhost:8010,http://localhost:8011,http://localhost:8012,http://localhost:8013,http://localhost:8014,http://77.237.245.47:8000,http://77.237.245.47:8001,http://77.237.245.47:8002,http://77.237.245.47:8003,http://77.237.245.47:8004,http://77.237.245.47:8005,http://77.237.245.47:8006,http://77.237.245.47:8007,http://77.237.245.47:8008,http://77.237.245.47:8009,http://77.237.245.47:8010,http://77.237.245.47:8011,http://77.237.245.47:8012,http://77.237.245.47:8013,http://77.237.245.47:8014
+
+services:
+  gateway:
+    <<: *backend-service
+    container_name: barakot-book-gateway
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: gateway
+      PORT: 9000
+      GATEWAY_PORT: 9000
+      DB_HOST: postgres
+      APP_SERVICE_URL: http://app:9001
+      MAIN_WAREHOUSE_SERVICE_URL: http://main-warehouse:9002
+      CLIENTS_SERVICE_URL: http://clients:9003
+      WORKERS_SERVICE_URL: http://workers:9004
+      POS_SERVICE_URL: http://pos:9005
+      BRANCH_SERVICE_URL: http://branch:9006
+      ONLINE_SHOP_SERVICE_URL: http://online-shop:9007
+      INSPECTION_SERVICE_URL: http://inspection:9008
+      SUPPLIERS_SERVICE_URL: http://suppliers:9009
+      BRANCH_POS_SERVICE_URL: http://branch-pos:9010
+      CORE_SETTINGS_SERVICE_URL: http://core-settings:9011
+      BRANCH_MOVEMENTS_SERVICE_URL: http://branch-movements:9012
+      BRANCH_USER_SERVICE_URL: http://branch-user:9013
+      BRANCH_INVENTORY_SERVICE_URL: http://branch-inventory:9014
+      BRANCH_INSPECTION_SERVICE_URL: http://branch-inspection:9015
+      HEALTHCHECK_PORT: 9000
+    ports:
+      - "9000:9000"
+    depends_on:
+      - postgres
+      - app
+      - main-warehouse
+      - clients
+      - workers
+      - pos
+      - branch
+      - online-shop
+      - inspection
+      - suppliers
+      - branch-pos
+      - core-settings
+      - branch-movements
+      - branch-user
+      - branch-inventory
+      - branch-inspection
+
+  app:
+    <<: *backend-service
+    container_name: barakot-book-app
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: app
+      AUTH_COOKIE_SECURE: "false"
+      MIGRATIONS_RUN_ON_START: "true"
+      PORT: 9001
+      DB_HOST: postgres
+      HEALTHCHECK_PORT: 9001
+    ports:
+      - "9001:9001"
+    depends_on:
+      - postgres
+    volumes:
+      - ./backend/uploads:/usr/src/app/uploads
+
+  main-warehouse:
+    <<: *backend-service
+    container_name: barakot-book-main-warehouse
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: main-warehouse
+      PORT: 9002
+      MAIN_WAREHOUSE_PORT: 9002
+      DB_HOST: postgres
+      HEALTHCHECK_PORT: 9002
+    ports:
+      - "9002:9002"
+    depends_on:
+      - postgres
+    volumes:
+      - ./backend/uploads:/usr/src/app/uploads
+
+  clients:
+    <<: *backend-service
+    container_name: barakot-book-clients
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: clients
+      PORT: 9003
+      CLIENTS_PORT: 9003
+      CLIENTS_SUPPLIERS_PORT: 9003
+      DB_HOST: postgres
+      HEALTHCHECK_PORT: 9003
+    ports:
+      - "9003:9003"
+    depends_on:
+      - postgres
+
+  workers:
+    <<: *backend-service
+    container_name: barakot-book-workers
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: workers
+      PORT: 9004
+      WORKERS_PORT: 9004
+      DB_HOST: postgres
+      HEALTHCHECK_PORT: 9004
+    ports:
+      - "9004:9004"
+    depends_on:
+      - postgres
+
+  pos:
+    <<: *backend-service
+    container_name: barakot-book-pos
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: pos
+      PORT: 9005
+      POS_PORT: 9005
+      DB_HOST: postgres
+      WORKERS_SERVICE_URL: http://workers:9004
+      HEALTHCHECK_PORT: 9005
+    ports:
+      - "9005:9005"
+    depends_on:
+      - postgres
+      - workers
+
+  branch:
+    <<: *backend-service
+    container_name: barakot-book-branch
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: branch
+      PORT: 9006
+      BRANCH_PORT: 9006
+      DB_HOST: postgres
+      HEALTHCHECK_PORT: 9006
+    ports:
+      - "9006:9006"
+    depends_on:
+      - postgres
+
+  online-shop:
+    <<: *backend-service
+    container_name: barakot-book-online-shop
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: online-shop
+      PORT: 9007
+      DB_HOST: postgres
+      UPLOADS_ROOT_DIR: /usr/src/app/uploads
+      HEALTHCHECK_PORT: 9007
+    ports:
+      - "9007:9007"
+    depends_on:
+      - postgres
+    volumes:
+      - ./backend/uploads:/usr/src/app/uploads
+
+  inspection:
+    <<: *backend-service
+    container_name: barakot-book-inspection
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: inspection
+      INSPECTION_PORT: 9008
+      PORT: 9008
+      DOCUMENTS_PORT: 9008
+      INSPECTION_SERVICE_URL: http://inspection:9008
+      DOCUMENTS_SERVICE_URL: http://inspection:9008
+      DB_HOST: postgres
+      HEALTHCHECK_PORT: 9008
+      HEALTHCHECK_PATH: /api/inspection-service/health
+    ports:
+      - "9008:9008"
+    depends_on:
+      - postgres
+
+  suppliers:
+    <<: *backend-service
+    container_name: barakot-book-suppliers
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: suppliers
+      PORT: 9009
+      SUPPLIERS_PORT: 9009
+      DB_HOST: postgres
+      HEALTHCHECK_PORT: 9009
+    ports:
+      - "9009:9009"
+    depends_on:
+      - postgres
+
+  branch-pos:
+    <<: *backend-service
+    container_name: barakot-book-branch-pos
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: branch-pos
+      PORT: 9010
+      BRANCH_POS_PORT: 9010
+      DB_HOST: postgres
+      WORKERS_SERVICE_URL: http://workers:9004
+      HEALTHCHECK_PORT: 9010
+    ports:
+      - "9010:9010"
+    depends_on:
+      - postgres
+      - workers
+
+  core-settings:
+    <<: *backend-service
+    container_name: barakot-book-core-settings
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: core-settings
+      PORT: 9011
+      CORE_SETTINGS_PORT: 9011
+      DB_HOST: postgres
+      HEALTHCHECK_PORT: 9011
+    ports:
+      - "9011:9011"
+    depends_on:
+      - postgres
+
+  branch-movements:
+    <<: *backend-service
+    container_name: barakot-book-branch-movements
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: branch-movements
+      PORT: 9012
+      BRANCH_MOVEMENTS_PORT: 9012
+      DB_HOST: postgres
+      HEALTHCHECK_PORT: 9012
+    ports:
+      - "9012:9012"
+    depends_on:
+      - postgres
+
+  branch-user:
+    <<: *backend-service
+    container_name: barakot-book-branch-user
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: branch-user
+      PORT: 9013
+      BRANCH_USER_PORT: 9013
+      DB_HOST: postgres
+      HEALTHCHECK_PORT: 9013
+    ports:
+      - "9013:9013"
+    depends_on:
+      - postgres
+
+  branch-inventory:
+    <<: *backend-service
+    container_name: barakot-book-branch-inventory
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: branch-inventory
+      PORT: 9014
+      BRANCH_INVENTORY_PORT: 9014
+      DB_HOST: postgres
+      HEALTHCHECK_PORT: 9014
+    ports:
+      - "9014:9014"
+    depends_on:
+      - postgres
+
+  branch-inspection:
+    <<: *backend-service
+    container_name: barakot-book-branch-inspection
+    environment:
+      <<: *backend-cors-env
+      APP_NAME: branch-inspection
+      PORT: 9015
+      BRANCH_INSPECTION_PORT: 9015
+      DB_HOST: postgres
+      HEALTHCHECK_PORT: 9015
+      HEALTHCHECK_PATH: /api/branch-inspection-service/health
+    ports:
+      - "9015:9015"
+    depends_on:
+      - postgres
+
+  shell:
+    <<: *frontend-service
+    container_name: barakot-book-shell
+    environment:
+      APP_ROOT: /srv/apps/shell/dist
+    ports:
+      - "8000:80"
+    depends_on:
+      - gateway
+
+  frontend-main-warehouse:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-main-warehouse
+    environment:
+      APP_ROOT: /srv/apps/warehouse/main-warehouse/dist
+    ports:
+      - "8001:80"
+
+  frontend-clients:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-clients
+    environment:
+      APP_ROOT: /srv/apps/warehouse/clients/dist
+    ports:
+      - "8002:80"
+
+  frontend-workers:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-workers
+    environment:
+      APP_ROOT: /srv/apps/warehouse/workers/dist
+    ports:
+      - "8003:80"
+
+  frontend-pos:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-pos
+    environment:
+      APP_ROOT: /srv/apps/warehouse/pos/dist
+    ports:
+      - "8004:80"
+
+  frontend-branches:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-branches
+    environment:
+      APP_ROOT: /srv/apps/warehouse/branches/dist
+    ports:
+      - "8005:80"
+
+  frontend-online-shop:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-online-shop
+    environment:
+      APP_ROOT: /srv/apps/warehouse/online-shop/dist
+    ports:
+      - "8006:80"
+
+  frontend-inspection:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-inspection
+    environment:
+      APP_ROOT: /srv/apps/warehouse/inspection/dist
+    ports:
+      - "8007:80"
+
+  frontend-suppliers:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-suppliers
+    environment:
+      APP_ROOT: /srv/apps/warehouse/suppliers/dist
+    ports:
+      - "8008:80"
+
+  frontend-branch-pos:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-branch-pos
+    environment:
+      APP_ROOT: /srv/apps/branch/branch-pos/dist
+    ports:
+      - "8009:80"
+
+  frontend-branch-movements:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-branch-movements
+    environment:
+      APP_ROOT: /srv/apps/branch/branch-movements/dist
+    ports:
+      - "8010:80"
+
+  frontend-branch-inventory:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-branch-inventory
+    environment:
+      APP_ROOT: /srv/apps/branch/branch-inventory/dist
+    ports:
+      - "8011:80"
+
+  frontend-core-settings:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-core-settings
+    environment:
+      APP_ROOT: /srv/apps/core-settings/dist
+    ports:
+      - "8012:80"
+
+  frontend-branch-user:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-branch-user
+    environment:
+      APP_ROOT: /srv/apps/branch/branch-user/dist
+    ports:
+      - "8013:80"
+
+  frontend-branch-inspection:
+    <<: *frontend-service
+    container_name: barakot-book-frontend-branch-inspection
+    environment:
+      APP_ROOT: /srv/apps/branch/branch-inspection/dist
+    ports:
+      - "8014:80"
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: barakot-book-postgres
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 3564744n
+      POSTGRES_DB: barakot_yangi
+    volumes:
+      - barakot_book_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d barakot_yangi"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  barakot_book_postgres_data:

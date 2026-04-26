@@ -1,0 +1,141 @@
+import type {
+  BookVariantSearchItem,
+  ReplenishmentRequestResponse,
+  VariantSnapshot,
+} from '../types/branch-replenishment-requests.types';
+
+export function gatewayApiBase() {
+  return (import.meta.env.VITE_GATEWAY_API_URL ?? 'http://localhost:9000/api').replace(/\/$/, '');
+}
+
+export async function readJson(response: Response) {
+  return response.json().catch(() => null);
+}
+
+export function toArray<T>(payload: unknown): T[] {
+  if (Array.isArray(payload)) return payload as T[];
+  if (payload && typeof payload === 'object') {
+    const data = (payload as { data?: unknown }).data;
+    if (Array.isArray(data)) return data as T[];
+    const results = (payload as { results?: unknown }).results;
+    if (Array.isArray(results)) return results as T[];
+  }
+  return [];
+}
+
+export function toObject<T>(payload: unknown): T | null {
+  if (!payload || typeof payload !== 'object') return null;
+  const data = (payload as { data?: unknown }).data;
+  if (data && typeof data === 'object' && !Array.isArray(data)) return data as T;
+  return payload as T;
+}
+
+export function formatDateTime(value?: string) {
+  if (!value) return '-';
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return value;
+  return new Intl.DateTimeFormat('uz-UZ', {
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+  }).format(date);
+}
+
+export function toNumber(value: unknown): number {
+  if (typeof value === 'number' && Number.isFinite(value)) return value;
+  if (typeof value === 'string') {
+    const parsed = Number(value.replace(/,/g, '').trim());
+    if (Number.isFinite(parsed)) return parsed;
+  }
+  return 0;
+}
+
+export function formatMoney(value: unknown) {
+  return new Intl.NumberFormat('uz-UZ', {
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 2,
+  }).format(toNumber(value));
+}
+
+export function formatRequestStatus(status: ReplenishmentRequestResponse['status']) {
+  const map: Record<ReplenishmentRequestResponse['status'], string> = {
+    submitted: 'Yuborilgan',
+    approved: 'Tasdiqlangan',
+    rejected: 'Bekor qilingan',
+    fulfilled: 'Otkazilgan',
+    delivered: 'Qabul qilingan',
+    cancelled: 'Cancelled',
+  };
+  return map[status] ?? status;
+}
+
+export function gatewayOrigin() {
+  const base = gatewayApiBase();
+  return base.endsWith('/api') ? base.slice(0, -4) : base;
+}
+
+export function resolveImageUrl(value: string) {
+  if (/^https?:\/\//i.test(value)) return value;
+  return `${gatewayOrigin()}${value.startsWith('/') ? '' : '/'}${value}`;
+}
+
+export async function fetchVariantSnapshot(
+  variantId: number,
+  sourceWarehouseId: number,
+): Promise<VariantSnapshot> {
+  let title = `Variant #${variantId}`;
+  let unitPrice = 0;
+  let code = '';
+  try {
+    const variantResponse = await fetch(`${gatewayApiBase()}/book-variants/${variantId}`, {
+      credentials: 'include',
+    });
+    if (!variantResponse.ok) return { title, unitPrice };
+
+    const variantPayload = await readJson(variantResponse);
+    const variant = toObject<{
+      id: number;
+      bookId?: number;
+      code?: string;
+      title?: string;
+      productName?: string | null;
+      wholesalePrice?: string | number | null;
+      salePrice?: string | number | null;
+      retailPrice?: string | number | null;
+    }>(variantPayload);
+
+    title = variant?.productName?.trim() || variant?.title?.trim() || title;
+    code = variant?.code?.trim() || '';
+    unitPrice =
+      toNumber(variant?.wholesalePrice) ||
+      toNumber(variant?.salePrice) ||
+      toNumber(variant?.retailPrice);
+
+    if (unitPrice <= 0 && code) {
+      const params = new URLSearchParams({ q: code, limit: '10' });
+      params.set('warehouseId', String(sourceWarehouseId));
+      const searchResponse = await fetch(
+        `${gatewayApiBase()}/book-variants/search?${params.toString()}`,
+        { credentials: 'include' },
+      );
+      if (searchResponse.ok) {
+        const searchPayload = await readJson(searchResponse);
+        const matches = toArray<BookVariantSearchItem>(searchPayload);
+        const exact = matches.find((item) => Number(item.id) === variantId);
+        const matched = exact ?? matches[0];
+        if (matched) {
+          unitPrice =
+            toNumber(matched.wholesalePrice) ||
+            toNumber(matched.salePrice) ||
+            toNumber(matched.retailPrice);
+          title = matched.productName?.trim() || matched.title || title;
+        }
+      }
+    }
+  } catch {
+    return { title, unitPrice };
+  }
+  return { title, unitPrice };
+}

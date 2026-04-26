@@ -1,0 +1,28 @@
+{
+  "name": "@frontend-nx2/shared",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "@frontend-nx2/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "nx": {
+    "name": "shared",
+    "tags": [
+      "type:shared"
+    ]
+  },
+  "dependencies": {
+    "tslib": "^2.3.0",
+    "yup": "^1.7.1"
+  }
+}

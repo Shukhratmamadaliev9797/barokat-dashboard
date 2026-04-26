@@ -1,0 +1,170 @@
+{
+  "app": {
+    "clients": {
+      "customerRefund": {
+        "modalTitle": "Customer extra payment",
+        "info": {
+          "date": "Date",
+          "user": "User",
+          "warehouse": "Warehouse",
+          "usdRate": "Exchange rate (USD)"
+        },
+        "form": {
+          "customerLabel": "Customer",
+          "customerPlaceholder": "Select customer...",
+          "paymentType": "Payment type",
+          "amount": "Customer amount",
+          "note": "Note",
+          "cancel": "Cancel",
+          "save": "Save and close"
+        },
+        "messages": {
+          "selectCustomer": "Select a customer",
+          "amountInvalid": "Invalid customer amount",
+          "rateMissing": "USD rate not found",
+          "saveError": "Failed to save",
+          "saveSuccess": "Customer extra payment saved"
+        },
+        "balance": {
+          "current": {
+            "uzs": "Current debt (UZS)",
+            "usd": "Current debt (USD)",
+            "card": "Current debt (Card)"
+          },
+          "after": {
+            "uzs": "Debt after change (UZS)",
+            "usd": "Debt after change (USD)",
+            "card": "Debt after change (Card)"
+          }
+        }
+      },
+      "customerPayment": {
+        "title": "Customer payments",
+        "add": "+ new payment",
+        "placeholder": "The payments list and create form will be connected in the next step.",
+        "modalTitle": "Customer payment",
+        "info": {
+          "date": "Date",
+          "user": "User",
+          "warehouse": "Warehouse",
+          "usdRate": "Exchange rate (USD)"
+        },
+        "form": {
+          "customerLabel": "Customer",
+          "customerPlaceholder": "Select customer...",
+          "paymentType": "Payment type",
+          "amount": "Payment amount",
+          "note": "Note",
+          "cancel": "Cancel",
+          "save": "Save and close"
+        },
+        "messages": {
+          "selectCustomer": "Select a customer",
+          "amountInvalid": "Invalid payment amount",
+          "rateMissing": "USD rate not found",
+          "notConnected": "Saving payments is not connected to the backend",
+          "saveSuccess": "Payment saved successfully",
+          "saveError": "Failed to save payment"
+        },
+        "table": {
+          "loading": "Loading payments...",
+          "empty": "No payments found",
+          "clientUnknown": "Unknown customer",
+          "columns": {
+            "document": "Document",
+            "client": "Customer",
+            "paymentType": "Payment type",
+            "date": "Date",
+            "amount": "Amount",
+            "status": "Status",
+            "note": "Note"
+          },
+          "paymentType": {
+            "som": "UZS",
+            "dollar": "USD",
+            "card": "Card"
+          },
+          "status": {
+            "confirmed": "Confirmed",
+            "cancelled": "Cancelled"
+          }
+        },
+        "balance": {
+          "current": {
+            "uzs": "Current debt (UZS)",
+            "usd": "Current debt (USD)",
+            "card": "Current debt (Card)"
+          },
+          "after": {
+            "uzs": "Debt after payment (UZS)",
+            "usd": "Debt after payment (USD)",
+            "card": "Debt after payment (Card)"
+          }
+        }
+      },
+      "balance": {
+        "title": "Debt overview",
+        "subtitle": "Customer debt movement",
+        "empty": "No debt data available",
+        "remainingDebt": "Outstanding debt",
+        "debtAdded": "Debt increased",
+        "debtPaid": "Debt paid",
+        "txCount": "Transaction count",
+        "currency": {
+          "uzs": "UZS (cash)",
+          "usd": "USD",
+          "card": "Card"
+        }
+      }
+    },
+    "suppliers": {
+      "title": "Suppliers",
+      "add": "+ Add supplier",
+      "createTitle": "Create supplier",
+      "back": "Back",
+      "searchPlaceholder": "Search by name, phone, or address...",
+      "empty": "No suppliers found",
+      "open": "Open",
+      "viewBalance": "View balance",
+      "detailTitle": "Supplier details",
+      "update": "Save",
+      "balanceTitle": "Balance",
+      "balanceSubtitle": "Calculated from ledger entries",
+      "balanceEmpty": "No balance data available",
+      "columns": {
+        "name": "Name",
+        "phone": "Phone",
+        "address": "Address",
+        "balanceUzs": "UZS balance",
+        "balanceUsd": "USD balance",
+        "balanceCard": "CARD balance",
+        "actions": "Actions"
+      },
+      "form": {
+        "name": "Name",
+        "telephone": "Phone",
+        "telephone2": "Secondary phone",
+        "address": "Address",
+        "term": "Term"
+      },
+      "payment": {
+        "title": "Supplier Payment",
+        "amount": "Amount *",
+        "currency": "Currency *",
+        "method": "Payment Method *",
+        "exchangeRate": "Exchange Rate *",
+        "date": "Date",
+        "notes": "Notes",
+        "notesPlaceholder": "Additional notes...",
+        "errorAmount": "Enter amount (must be greater than 0)",
+        "errorExchangeRate": "Enter exchange rate for USD",
+        "errorSave": "Error saving payment",
+        "success": "Payment saved successfully",
+        "methodCashUZS": "Cash (UZS)",
+        "methodCashUSD": "Cash (USD)",
+        "methodCard": "Card",
+        "methodTransfer": "Transfer"
+      }
+    }
+  }
+}

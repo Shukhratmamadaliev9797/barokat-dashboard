@@ -1,0 +1,11 @@
+node_modules
+dist
+.nx
+tmp
+.__mf__temp
+.git
+*.log
+apps/**/dist
+**/dist
+**/.vite
+**/.nx/cache

@@ -1,0 +1,13 @@
+{
+  "name": "@frontend-nx2/branch-pos",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "branch-pos",
+    "tags": [
+      "type:app",
+      "scope:branch-pos",
+      "app:remote"
+    ]
+  }
+}

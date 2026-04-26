@@ -1,0 +1,48 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: parent-api
+  namespace: smart-city
+  labels:
+    app: parent-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: parent-api
+  template:
+    metadata:
+      labels:
+        app: parent-api
+    spec:
+      containers:
+        - name: parent-api
+          image: smart-city-parent:latest
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - configMapRef:
+                name: smart-city-config
+            - secretRef:
+                name: smart-city-secrets
+          env:
+            - name: PORT
+              value: "5000"
+            - name: HEALTHCHECK_PATH
+              value: "/health"
+            - name: HEALTHCHECK_PORT
+              value: "5000"
+          ports:
+            - name: http
+              containerPort: 5000
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /ready
+              port: http
+            initialDelaySeconds: 30
+            periodSeconds: 30

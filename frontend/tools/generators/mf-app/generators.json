@@ -1,0 +1,10 @@
+{
+  "$schema": "http://json-schema.org/schema",
+  "generators": {
+    "generator": {
+      "factory": "./generator",
+      "schema": "./schema.json",
+      "description": "Create a module-federation host or remote app."
+    }
+  }
+}

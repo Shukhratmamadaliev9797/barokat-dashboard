@@ -1,0 +1,16 @@
+{
+  "moduleFileExtensions": ["js", "json", "ts"],
+  "rootDir": ".",
+  "testEnvironment": "node",
+  "testRegex": ".e2e-spec.ts$",
+  "moduleNameMapper": {
+    "^@app/(.*)$": "<rootDir>/../src/$1",
+    "^@common/(.*)$": "<rootDir>/../../libs/common/src/$1",
+    "^@access-control/(.*)$": "<rootDir>/../../libs/access-control/src/$1",
+    "^@contracts/(.*)$": "<rootDir>/../../libs/contracts/src/$1",
+    "^@policy/(.*)$": "<rootDir>/../../libs/policy/src/$1"
+  },
+  "transform": {
+    "^.+\\.(t|j)s$": "ts-jest"
+  }
+}

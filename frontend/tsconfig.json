@@ -1,0 +1,112 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/shell-e2e"
+    },
+    {
+      "path": "./apps/shell"
+    },
+    {
+      "path": "./libs/ui"
+    },
+    {
+      "path": "./libs/shared"
+    },
+    {
+      "path": "./libs/store"
+    },
+    {
+      "path": "./libs/interfaces"
+    },
+    {
+      "path": "./libs/api"
+    },
+    {
+      "path": "./libs/i18n"
+    },
+    {
+      "path": "./apps/warehouse/main-warehouse-e2e"
+    },
+    {
+      "path": "./apps/warehouse/main-warehouse"
+    },
+    {
+      "path": "./apps/warehouse/clients-e2e"
+    },
+    {
+      "path": "./apps/warehouse/clients"
+    },
+    {
+      "path": "./apps/warehouse/workers-e2e"
+    },
+    {
+      "path": "./apps/warehouse/workers"
+    },
+    {
+      "path": "./apps/warehouse/pos-e2e"
+    },
+    {
+      "path": "./apps/warehouse/pos"
+    },
+    {
+      "path": "./apps/warehouse/branches-e2e"
+    },
+    {
+      "path": "./apps/warehouse/branches"
+    },
+    {
+      "path": "./apps/warehouse/online-shop-e2e"
+    },
+    {
+      "path": "./apps/warehouse/online-shop"
+    },
+    {
+      "path": "./apps/warehouse/inspection-e2e"
+    },
+    {
+      "path": "./apps/warehouse/inspection"
+    },
+    {
+      "path": "./apps/warehouse/suppliers-e2e"
+    },
+    {
+      "path": "./apps/warehouse/suppliers"
+    },
+    {
+      "path": "./apps/branch/branch-pos-e2e"
+    },
+    {
+      "path": "./apps/branch/branch-pos"
+    },
+    {
+      "path": "./apps/branch/branch-user-e2e"
+    },
+    {
+      "path": "./apps/branch/branch-user"
+    },
+    {
+      "path": "./apps/branch/branch-movements-e2e"
+    },
+    {
+      "path": "./apps/branch/branch-movements"
+    },
+    {
+      "path": "./apps/branch/branch-inventory-e2e"
+    },
+    {
+      "path": "./apps/branch/branch-inventory"
+    },
+    {
+      "path": "./apps/core-settings-e2e"
+    },
+    {
+      "path": "./apps/core-settings"
+    },
+    {
+      "path": "./apps/branch/branch-inspection"
+    }
+  ]
+}

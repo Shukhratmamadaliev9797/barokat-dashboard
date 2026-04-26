@@ -1,0 +1,13 @@
+{
+  "name": "@frontend-nx2/clients",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "clients",
+    "tags": [
+      "type:app",
+      "scope:clients",
+      "app:remote"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@frontend-nx2/inspection",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "name": "inspection",
+    "tags": [
+      "type:app",
+      "scope:inspection",
+      "app:remote"
+    ]
+  }
+}

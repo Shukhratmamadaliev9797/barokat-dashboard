@@ -1,0 +1,176 @@
+.pos-recent-sales-details-modal {
+  width: 100%;
+  max-width: none;
+}
+.pos-recent-sales-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.pos-recent-sales-table th,
+.pos-recent-sales-table td {
+  padding: 10px 12px;
+  border-top: 1px solid var(--color-slate-border);
+  text-align: left;
+}
+.pos-recent-sales-table thead th {
+  border-top: 0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-muted);
+  background: var(--color-panel-strong);
+}
+.pos-recent-sales-row {
+  cursor: pointer;
+}
+.pos-recent-sales-row:hover {
+  background: rgba(56, 189, 248, 0.08);
+}
+.pos-recent-sales-total {
+  margin-top: 12px;
+}
+.pos-search-modal-input {
+  margin-bottom: 10px;
+}
+.pos-search-modal-input-wrap {
+  position: relative;
+}
+.pos-search-modal-input-wrap .pos-search-modal-input {
+  padding-right: 110px;
+  margin-bottom: 10px;
+}
+.pos-search-mode-select {
+  position: absolute;
+  right: 1px;
+  top: 1px;
+  height: 36px;
+  min-width: 104px;
+  border: 0;
+  border-left: 1px solid var(--color-slate-border);
+  border-radius: 0 var(--radius, 12px) var(--radius, 12px) 0;
+  background: var(--color-panel);
+  color: var(--color-title);
+  font-size: 12px;
+  padding: 0 10px;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+.pos-search-mode-select:focus {
+  border-left-color: var(--color-cyan-500);
+  box-shadow: none;
+}
+.pos-search-modal-results {
+  max-height: 320px;
+}
+.pos-modal-title {
+  margin: 0 0 12px;
+  color: var(--color-title);
+  font-size: 18px;
+  font-weight: 700;
+}
+.pos-modal-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.pos-modal-title-row .pos-modal-title {
+  margin: 0;
+}
+.pos-modal-close-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius, 12px);
+  border: 1px solid var(--color-slate-border);
+  background: var(--color-panel);
+  color: var(--color-title);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.pos-modal-close-btn:hover {
+  background: rgba(148, 163, 184, 0.14);
+}
+.pos-product-meta {
+  border: 1px solid var(--color-slate-border);
+  border-radius: var(--radius, 12px);
+  background: var(--color-panel);
+  padding: 10px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.pos-product-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+.pos-product-meta-row strong {
+  color: var(--color-title);
+}
+.pos-modal-mode {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.pos-price-mode-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.pos-party-tab-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  padding: 4px;
+  border: 1px solid var(--color-slate-border);
+  border-radius: var(--radius, 12px);
+  background: var(--color-panel);
+}
+.pos-party-tab-grid .pos-mode-btn {
+  border: 0;
+  border-radius: var(--radius, 12px);
+  background: transparent;
+}
+.pos-mode-btn {
+  height: 36px;
+  border-radius: var(--radius, 12px);
+  border: 1px solid var(--color-slate-border);
+  background: var(--color-panel);
+  color: var(--color-title);
+  cursor: pointer;
+}
+.pos-mode-btn.is-active {
+  border-color: var(--color-cyan-500);
+  box-shadow: 0 0 0 1px var(--color-cyan-500);
+}
+.pos-party-tab-grid .pos-mode-btn.is-active {
+  border-color: transparent;
+  box-shadow: none;
+  background: rgba(56, 189, 248, 0.14);
+  color: var(--color-title);
+}
+.pos-mode-btn.is-disabled {
+  opacity: 0.72;
+  cursor: not-allowed;
+}
+.pos-price-mode-btn {
+  height: auto;
+  min-height: 58px;
+  padding: 9px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
+  text-align: left;
+}

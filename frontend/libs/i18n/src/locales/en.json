@@ -1,0 +1,195 @@
+{
+  "common": {
+    "appName": "Smart City",
+    "signIn": "Sign In",
+    "signOut": "Sign Out",
+    "logout": "Logout",
+    "username": "Username",
+    "password": "Password",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Submit",
+    "saveChanges": "Save Changes",
+    "cancel": "Cancel",
+    "save": "Save",
+    "saving": "Saving...",
+    "loading": "Loading",
+    "loadingSession": "Verifying session...",
+    "currencyUZS": "So'm",
+    "currencyUSD": "Dollar",
+    "currencyCard": "Card",
+    "accessDeniedTitle": "Access denied",
+    "accessDeniedBody": "Your account does not have permission to view this page.",
+    "loginFailed": "Login failed",
+    "authError": "Authentication failed. Please try again.",
+    "sessionExpired": "Session expired. Please log in again.",
+    "sending": "Sending...",
+    "signingIn": "Signing in...",
+    "signingOut": "Signing out...",
+    "success": "Success",
+    "error": "Error",
+    "language": "Language",
+    "languageUzLatn": "Uzbek (Latin)",
+    "languageUzCyrl": "Uzbek (Cyrillic)",
+    "languageRu": "Russian",
+    "languageEn": "English",
+    "requiredMarker": "*",
+    "date": {
+      "today": "Today"
+    },
+    "table": {
+      "rowsPerPage": "Rows per page",
+      "rowsPerPageLabel": "Rows per page:",
+      "of": "of",
+      "search": "Search",
+      "searchPlaceholder": "Search...",
+      "filters": "Filters",
+      "filterOptions": "Filter Options",
+      "quickDateFilters": "Quick Date Filters",
+      "applyFilters": "Apply",
+      "clearFilters": "Reset",
+      "all": "All",
+      "selectDate": "Select date",
+      "enterValue": "Enter value",
+      "noResults": "No results",
+      "empty": "No data available",
+      "noOptions": "No options found",
+      "scrollMore": "Scroll for more... ({{count}} remaining)",
+      "actions": "Actions",
+      "loading": "Loading...",
+      "daily": "Daily",
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "previous": "Previous",
+      "next": "Next",
+      "pageRange": "{{start}}-{{end}} of {{total}}",
+      "ellipsis": "...",
+      "labelSuffix": "{{label}}:",
+      "emptyValue": "-",
+      "createAction": "+ {{label}}"
+    },
+    "menu": {
+      "open": "Open menu",
+      "close": "Close menu",
+      "closeSymbol": "×",
+      "expand": "Expand sidebar",
+      "collapse": "Collapse sidebar"
+    },
+    "panel": {
+      "system": "System",
+      "status": "Status"
+    },
+    "status": {
+      "ready": "Ready"
+    },
+    "themeDark": "Dark mode",
+    "themeLight": "Light mode"
+  },
+  "inventory": {
+    "title": "Books",
+    "addBook": "+ Add book",
+    "searchPlaceholder": "Search by Code or book name...",
+    "statusAll": "All statuses",
+    "statusActive": "Active",
+    "statusInactive": "Inactive",
+    "clear": "Clear",
+    "empty": "No books yet"
+  },
+  "kirim": {
+    "title": "Goods Receipt",
+    "subtitle": "Inbound stock batches and documents",
+    "newKirim": "+ New Receipt",
+    "searchPlaceholder": "Search by document number...",
+    "empty": "No receipt documents yet",
+    "status": {
+      "all": "All statuses",
+      "draft": "Draft",
+      "confirmed": "Confirmed",
+      "cancelled": "Cancelled"
+    },
+    "table": {
+      "date": "Date",
+      "docNumber": "Document #",
+      "supplier": "Supplier",
+      "itemCount": "Items",
+      "total": "Total (UZS)",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "actions": {
+      "view": "View",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "confirmDelete": "Confirm delete?",
+      "confirmCancel": "Confirm cancel?"
+    },
+    "create": {
+      "title": "New Receipt",
+      "subtitle": "Enter receipt document details",
+      "saveAsDraft": "Save as Draft",
+      "confirmReceipt": "Confirm Receipt",
+      "back": "Back",
+      "header": {
+        "title": "General Information",
+        "supplier": "Supplier",
+        "receivedAt": "Received at",
+        "docNumber": "Document #",
+        "currency": "Currency",
+        "exchangeRate": "Rate (1 USD = ? UZS)",
+        "totalExtraCost": "Extra costs",
+        "notes": "Notes",
+        "autoDistribute": "Auto-distribute extra costs"
+      }
+    },
+    "line": {
+      "type": "Type",
+      "barcode": "Barcode",
+      "item": "Item",
+      "unit": "Unit",
+      "stock": "Stock",
+      "batch": "Batch",
+      "qty": "Qty",
+      "supplierPrice": "Supplier price",
+      "extraPerUnit": "Extra/unit",
+      "incomingPrice": "Incoming price",
+      "wholesalePercent": "Whsl. %",
+      "wholesalePrice": "Wholesale price",
+      "salePrice": "Sale price",
+      "retailPrice": "Retail price",
+      "print": "Print",
+      "addItem": "+ Add item"
+    },
+    "modal": {
+      "title": "Search item",
+      "searchPlaceholder": "By name or barcode...",
+      "filterAll": "All",
+      "filterBooks": "Books",
+      "filterProducts": "Products",
+      "empty": "Nothing found",
+      "stock": "Stock"
+    },
+    "itemType": {
+      "book": "Book",
+      "product": "Product"
+    },
+    "unit": {
+      "gram": "Gram",
+      "dona": "Piece",
+      "qadoq": "Pack",
+      "shtuk": "Piece",
+      "upakovka": "Pack",
+      "book": "Piece"
+    },
+    "summary": {
+      "totalQty": "Total qty",
+      "totalSupplier": "Total supplier",
+      "totalIncoming": "Total incoming"
+    },
+    "errors": {
+      "draftOnly": "Only draft documents can be edited",
+      "confirmFailed": "Error confirming receipt",
+      "deleteFailed": "Error deleting document"
+    }
+  }
+}

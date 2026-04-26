@@ -1,0 +1,77 @@
+import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
+import { Type } from 'class-transformer';
+import {
+  IsDateString,
+  IsIn,
+  IsInt,
+  IsNotEmpty,
+  IsNumber,
+  IsOptional,
+  IsPositive,
+  IsString,
+  MaxLength,
+} from 'class-validator';
+import { CUSTOMER_PAYMENT_TYPES } from '../entities/customer-payment.entity';
+
+export class CreateCustomerPaymentDto {
+  @ApiProperty({ example: 12 })
+  @Type(() => Number)
+  @IsInt()
+  @IsPositive()
+  clientId: number;
+
+  @ApiProperty({ enum: CUSTOMER_PAYMENT_TYPES, example: 'SOM' })
+  @IsString()
+  @IsIn(CUSTOMER_PAYMENT_TYPES)
+  paymentType: (typeof CUSTOMER_PAYMENT_TYPES)[number];
+
+  @ApiProperty({ example: 120000, description: "Xaridor to'layotgan summa" })
+  @Type(() => Number)
+  @IsNumber()
+  @IsPositive()
+  customerAmount: number;
+
+  @ApiPropertyOptional({
+    example: 120000,
+    description: 'Kassa qabul qilgan summa',
+  })
+  @Type(() => Number)
+  @IsOptional()
+  @IsNumber()
+  @IsPositive()
+  cashAmount?: number;
+
+  @ApiPropertyOptional({ example: 'Asosiy ombor' })
+  @IsOptional()
+  @IsString()
+  @MaxLength(120)
+  warehouseName?: string;
+
+  @ApiPropertyOptional({ example: '2026-03-14T12:00:00.000Z' })
+  @IsOptional()
+  @IsDateString()
+  paymentDate?: string;
+
+  @ApiPropertyOptional({
+    example: 12500,
+    description: "Dollar to'lovi uchun kurs",
+  })
+  @Type(() => Number)
+  @IsOptional()
+  @IsNumber()
+  @IsPositive()
+  exchangeRate?: number;
+
+  @ApiPropertyOptional({ example: 'Qarz uchun to`lov' })
+  @IsOptional()
+  @IsString()
+  @MaxLength(2000)
+  notes?: string;
+
+  @ApiPropertyOptional({ example: 'admin' })
+  @IsOptional()
+  @IsString()
+  @IsNotEmpty()
+  @MaxLength(120)
+  createdByUser?: string;
+}

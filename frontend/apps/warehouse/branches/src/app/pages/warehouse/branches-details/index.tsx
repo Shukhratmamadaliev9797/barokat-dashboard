@@ -1,0 +1,1 @@
+export { BranchesDetailsPage } from './components';

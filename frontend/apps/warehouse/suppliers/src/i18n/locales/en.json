@@ -1,0 +1,146 @@
+{
+  "app": {
+    "suppliers": {
+      "title": "Suppliers",
+      "add": "+ Add supplier",
+      "createTitle": "Create supplier",
+      "back": "Back",
+      "searchPlaceholder": "Search by name, phone, or address...",
+      "empty": "No suppliers found",
+      "open": "Open",
+      "viewBalance": "View balance",
+      "detailTitle": "Supplier details",
+      "update": "Save",
+      "balanceTitle": "Balance",
+      "balanceSubtitle": "Calculated from ledger entries",
+      "balanceEmpty": "No balance data available",
+      "columns": {
+        "name": "Name",
+        "phone": "Phone",
+        "address": "Address",
+        "balanceUzs": "UZS balance",
+        "balanceUsd": "USD balance",
+        "balanceCard": "CARD balance",
+        "actions": "Actions"
+      },
+      "archiveModal": {
+        "title": "Archive supplier",
+        "confirm": "Archive",
+        "description": "Archived suppliers are hidden from the list, while linked documents remain available."
+      },
+      "form": {
+        "name": "Name",
+        "telephone": "Phone",
+        "telephone2": "Secondary phone",
+        "address": "Address",
+        "term": "Term"
+      },
+      "payment": {
+        "title": "Supplier Payment",
+        "amount": "Amount *",
+        "currency": "Currency *",
+        "method": "Payment Method *",
+        "exchangeRate": "Exchange Rate *",
+        "date": "Date",
+        "notes": "Notes",
+        "notesPlaceholder": "Additional notes...",
+        "errorAmount": "Enter amount (must be greater than 0)",
+        "errorExchangeRate": "Enter exchange rate for USD",
+        "errorSave": "Error saving payment",
+        "success": "Payment saved successfully",
+        "methodCashUZS": "Cash (UZS)",
+        "methodCashUSD": "Cash (USD)",
+        "methodCard": "Card",
+        "methodTransfer": "Transfer"
+      },
+      "paymentPage": {
+        "title": "Supplier Payments",
+        "add": "New payment",
+        "modalTitle": "Add supplier payment",
+        "table": {
+          "columns": {
+            "document": "Document",
+            "supplier": "Supplier",
+            "method": "Payment method",
+            "date": "Date",
+            "amount": "Amount",
+            "note": "Note"
+          },
+          "loading": "Loading payments...",
+          "empty": "No payments found",
+          "unknownSupplier": "Unknown supplier"
+        },
+        "form": {
+          "supplier": "Name",
+          "selectSupplier": "Select supplier",
+          "paymentType": "Payment type",
+          "amount": "Amount",
+          "note": "Note"
+        },
+        "balance": {
+          "current": {
+            "uzs": "Current debt UZS",
+            "usd": "Current debt USD",
+            "card": "Current debt CARD"
+          },
+          "after": {
+            "uzs": "After payment UZS",
+            "usd": "After payment USD",
+            "card": "After payment CARD"
+          }
+        },
+        "info": {
+          "date": "Date",
+          "user": "User",
+          "warehouse": "Warehouse",
+          "usdRate": "USD rate"
+        }
+      },
+      "paymentToSupplierPage": {
+        "title": "Pay To Supplier",
+        "add": "New payment",
+        "modalTitle": "Add payment to supplier",
+        "table": {
+          "columns": {
+            "document": "Document",
+            "supplier": "Supplier",
+            "method": "Payment method",
+            "date": "Date",
+            "amount": "Amount",
+            "note": "Note"
+          },
+          "loading": "Loading payments...",
+          "empty": "No payments found",
+          "unknownSupplier": "Unknown supplier"
+        },
+        "form": {
+          "supplier": "Name",
+          "selectSupplier": "Select supplier",
+          "paymentType": "Payment type",
+          "amount": "Amount",
+          "note": "Note"
+        },
+        "balance": {
+          "current": {
+            "uzs": "Current debt UZS",
+            "usd": "Current debt USD",
+            "card": "Current debt CARD"
+          },
+          "after": {
+            "uzs": "After payment UZS",
+            "usd": "After payment USD",
+            "card": "After payment CARD"
+          }
+        },
+        "info": {
+          "date": "Date",
+          "user": "User",
+          "warehouse": "Warehouse",
+          "usdRate": "USD rate"
+        }
+      },
+      "search": "Search",
+      "mainInfoTitle": "Main information"
+    }
+  }
+}

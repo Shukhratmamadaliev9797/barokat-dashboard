@@ -1,0 +1,1 @@
+export { BranchInventoryDetailsPage } from './components';

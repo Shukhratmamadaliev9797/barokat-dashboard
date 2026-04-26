@@ -1,0 +1,195 @@
+{
+  "common": {
+    "appName": "Smart City",
+    "signIn": "Войти",
+    "signOut": "Выйти",
+    "logout": "Выйти",
+    "username": "Имя пользователя",
+    "password": "Пароль",
+    "email": "Эл. почта",
+    "message": "Сообщение",
+    "submit": "Отправить",
+    "saveChanges": "Сохранить изменения",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "saving": "Сохранение...",
+    "loading": "Загрузка",
+    "loadingSession": "Проверка сессии...",
+    "currencyUZS": "Сум",
+    "currencyUSD": "Доллар",
+    "currencyCard": "Карта",
+    "accessDeniedTitle": "Доступ запрещен",
+    "accessDeniedBody": "У вашей учетной записи нет прав для просмотра этой страницы.",
+    "loginFailed": "Не удалось войти",
+    "authError": "Ошибка аутентификации. Повторите попытку.",
+    "sessionExpired": "Сессия истекла. Войдите снова.",
+    "sending": "Отправка...",
+    "signingIn": "Вход...",
+    "signingOut": "Выход...",
+    "success": "Успех",
+    "error": "Ошибка",
+    "language": "Язык",
+    "languageUzLatn": "Узбекский (латиница)",
+    "languageUzCyrl": "Узбекский (кириллица)",
+    "languageRu": "Русский",
+    "languageEn": "Английский",
+    "requiredMarker": "*",
+    "date": {
+      "today": "Сегодня"
+    },
+    "table": {
+      "rowsPerPage": "Строк на страницу",
+      "rowsPerPageLabel": "Строк на страницу:",
+      "of": "из",
+      "search": "Поиск",
+      "searchPlaceholder": "Поиск...",
+      "filters": "Фильтры",
+      "filterOptions": "Параметры фильтра",
+      "quickDateFilters": "Быстрые фильтры дат",
+      "applyFilters": "Применить",
+      "clearFilters": "Сбросить",
+      "all": "Все",
+      "selectDate": "Выберите дату",
+      "enterValue": "Введите значение",
+      "noResults": "Нет результатов",
+      "empty": "Нет данных",
+      "noOptions": "Нет вариантов",
+      "scrollMore": "Прокрутите для продолжения... (осталось {{count}})",
+      "actions": "Действия",
+      "loading": "Загрузка...",
+      "daily": "День",
+      "weekly": "Неделя",
+      "monthly": "Месяц",
+      "yearly": "Год",
+      "previous": "Назад",
+      "next": "Вперед",
+      "pageRange": "{{start}}-{{end}} из {{total}}",
+      "ellipsis": "...",
+      "labelSuffix": "{{label}}:",
+      "emptyValue": "-",
+      "createAction": "+ {{label}}"
+    },
+    "menu": {
+      "open": "Открыть меню",
+      "close": "Закрыть меню",
+      "closeSymbol": "×",
+      "expand": "Развернуть панель",
+      "collapse": "Свернуть панель"
+    },
+    "panel": {
+      "system": "Система",
+      "status": "Статус"
+    },
+    "status": {
+      "ready": "Готово"
+    },
+    "themeDark": "Темная тема",
+    "themeLight": "Светлая тема"
+  },
+  "inventory": {
+    "title": "Книги",
+    "addBook": "+ Добавить книгу",
+    "searchPlaceholder": "Поиск по Code или названию книги...",
+    "statusAll": "Все статусы",
+    "statusActive": "Активный",
+    "statusInactive": "Неактивный",
+    "clear": "Очистить",
+    "empty": "Книг пока нет"
+  },
+  "kirim": {
+    "title": "Приход товаров",
+    "subtitle": "Партии и документы, поступившие на склад",
+    "newKirim": "+ Новый приход",
+    "searchPlaceholder": "Поиск по номеру документа...",
+    "empty": "Документов прихода пока нет",
+    "status": {
+      "all": "Все статусы",
+      "draft": "Черновик",
+      "confirmed": "Подтверждён",
+      "cancelled": "Отменён"
+    },
+    "table": {
+      "date": "Дата",
+      "docNumber": "Номер документа",
+      "supplier": "Поставщик",
+      "itemCount": "Кол-во позиций",
+      "total": "Итого (UZS)",
+      "status": "Статус",
+      "actions": "Действия"
+    },
+    "actions": {
+      "view": "Просмотр",
+      "cancel": "Отменить",
+      "delete": "Удалить",
+      "confirmDelete": "Подтвердить удаление?",
+      "confirmCancel": "Подтвердить отмену?"
+    },
+    "create": {
+      "title": "Новый приход",
+      "subtitle": "Введите данные документа прихода",
+      "saveAsDraft": "Сохранить как черновик",
+      "confirmReceipt": "Подтвердить приход",
+      "back": "Назад",
+      "header": {
+        "title": "Общие сведения",
+        "supplier": "Поставщик",
+        "receivedAt": "Дата приёмки",
+        "docNumber": "Номер документа",
+        "currency": "Валюта",
+        "exchangeRate": "Курс (1 USD = ? UZS)",
+        "totalExtraCost": "Доп. расходы",
+        "notes": "Примечание",
+        "autoDistribute": "Авто-распределение расходов"
+      }
+    },
+    "line": {
+      "type": "Тип",
+      "barcode": "Штрих-код",
+      "item": "Товар",
+      "unit": "Ед.",
+      "stock": "Остаток",
+      "batch": "Партия",
+      "qty": "Кол-во",
+      "supplierPrice": "Цена пост.",
+      "extraPerUnit": "Доп./ед.",
+      "incomingPrice": "Цена прихода",
+      "wholesalePercent": "Опт %",
+      "wholesalePrice": "Опт. цена",
+      "salePrice": "Цена со скидкой",
+      "retailPrice": "Розн. цена",
+      "print": "Печать",
+      "addItem": "+ Добавить товар"
+    },
+    "modal": {
+      "title": "Поиск товара",
+      "searchPlaceholder": "По названию или штрих-коду...",
+      "filterAll": "Все",
+      "filterBooks": "Книги",
+      "filterProducts": "Товары",
+      "empty": "Ничего не найдено",
+      "stock": "Остаток"
+    },
+    "itemType": {
+      "book": "Книга",
+      "product": "Товар"
+    },
+    "unit": {
+      "gram": "Грамм",
+      "dona": "Шт.",
+      "qadoq": "Упак.",
+      "shtuk": "Шт.",
+      "upakovka": "Упак.",
+      "book": "Шт."
+    },
+    "summary": {
+      "totalQty": "Итого кол-во",
+      "totalSupplier": "Итого пост.",
+      "totalIncoming": "Итого приход"
+    },
+    "errors": {
+      "draftOnly": "Редактировать можно только черновики",
+      "confirmFailed": "Ошибка при подтверждении",
+      "deleteFailed": "Ошибка при удалении"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+﻿apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: gateway
+  namespace: smart-city
+  labels:
+    app: gateway
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: gateway
+  template:
+    metadata:
+      labels:
+        app: gateway
+    spec:
+      containers:
+        - name: gateway
+          image: smart-city-gateway:latest
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - configMapRef:
+                name: smart-city-config
+            - secretRef:
+                name: smart-city-secrets
+          env:
+            - name: GATEWAY_PORT
+              value: "7000"
+            - name: GATEWAY_BODY_LIMIT
+              value: "1mb"
+            - name: HEALTHCHECK_PATH
+              value: "/api/health"
+            - name: HEALTHCHECK_PORT
+              value: "7000"
+          ports:
+            - name: http
+              containerPort: 7000
+          readinessProbe:
+            httpGet:
+              path: /api/health
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /api/ready
+              port: http
+            initialDelaySeconds: 30
+            periodSeconds: 30
